@@ -658,6 +658,10 @@ def render(day: str, flash: str = "", flash_err: bool = False) -> str:
                  f"<input type={kind} name={key} value='{shown}' autocomplete=off>")
     p.append(f"<label>Model API key (for chat; leave blank to keep{' the saved one' if lim.get('ANTHROPIC_API_KEY') else ''})</label>"
              f"<input type=password name=ANTHROPIC_API_KEY placeholder='{'saved' if lim.get('ANTHROPIC_API_KEY') else 'sk-ant-...'}'>")
+    tok_saved = bool(cred_saved("CLAUDE_CODE_OAUTH_TOKEN"))
+    p.append(f"<label>AI login token{' (saved)' if tok_saved else ''} &mdash; run <code>claude setup-token</code> on any computer "
+             f"and paste what it prints; blank keeps the saved one</label>"
+             f"<input type=password name=CLAUDE_CODE_OAUTH_TOKEN autocomplete=off placeholder='{'saved' if tok_saved else 'sk-ant-oat01-...'}'>")
     p.append(f"<div class=toggle><input type=checkbox id=live name=TRADER_LIVE value=true"
              f"{' checked' if live_flag else ''}><label for=live style='margin:0'>LIVE &mdash; place real orders "
              f"(unticked = shadow, decides and logs only)</label></div>"
@@ -747,6 +751,11 @@ def write_limits(form: dict) -> str:
         if not _re2.fullmatch(r"[A-Za-z0-9_\-]{2,128}", raw):
             return f"{ck}: unexpected characters"
         new[ck] = raw
+    tok = (form.get("CLAUDE_CODE_OAUTH_TOKEN") or [""])[0].strip()
+    if tok:
+        if not _re2.fullmatch(r"sk-ant-[A-Za-z0-9_\-]{30,400}", tok):
+            return "that does not look like a token from claude setup-token (sk-ant-oat01-...)"
+        new["CLAUDE_CODE_OAUTH_TOKEN"] = tok
     key = (form.get("ANTHROPIC_API_KEY") or [""])[0].strip()
     if key:
         if not key.startswith("sk-ant-") or len(key) < 40:

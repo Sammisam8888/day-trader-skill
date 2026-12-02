@@ -458,6 +458,31 @@ def run_cli(prompt: str, timeout: int = TIMEOUT, tools: str = "", low: bool = Fa
         return _run_cli(prompt, timeout, tools)
 
 
+TOKEN_KEY = "CLAUDE_CODE_OAUTH_TOKEN"
+
+
+def with_token(cmd: list) -> tuple:
+    """The CLI's own login on the box expires (1 Dec 2026: every scan failed with "this
+    login reached its time limit"). A long-lived token from `claude setup-token`, saved
+    in the env file (dashboard Controls), is handed to the CLI through sudo's
+    environment, never on the command line."""
+    tok = common.setting(TOKEN_KEY)
+    if not tok or not cmd or cmd[0] != "sudo":
+        return cmd, None
+    return [cmd[0], f"--preserve-env={TOKEN_KEY}", *cmd[1:]], dict(os.environ, **{TOKEN_KEY: tok})
+
+
+def _run(cmd: list, prompt: str, timeout: int):
+    c, env = with_token(cmd)
+    r = subprocess.run(c, input=prompt, capture_output=True, text=True, timeout=timeout,
+                       cwd=f"/home/{CLI_USER}", env=env)
+    if env is not None and r.returncode != 0 and "preserve" in (r.stderr or ""):
+        common.log("brain", {"event": "token_not_passed", "reason": r.stderr[-200:]})
+        r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=timeout,
+                           cwd=f"/home/{CLI_USER}")
+    return r
+
+
 def _run_cli(prompt: str, timeout: int, tools: str) -> str:
     exe = find_cli()
     if not exe:
@@ -475,12 +500,10 @@ def _run_cli(prompt: str, timeout: int, tools: str) -> str:
         # usage on every scan. Keep the subscription login; drop the rest.
         cmd += ["--system-prompt", LEAN_SYSTEM, "--strict-mcp-config", "--disable-slash-commands",
                 "--setting-sources", "user"]
-    r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=timeout,
-                       cwd=f"/home/{CLI_USER}")
+    r = _run(cmd, prompt, timeout)
     if r.returncode != 0 and cmd != full:
         common.log("brain", {"event": "lean_cli_failed", "reason": (r.stderr or r.stdout)[-200:]})
-        r = subprocess.run(full, input=prompt, capture_output=True, text=True, timeout=timeout,
-                           cwd=f"/home/{CLI_USER}")
+        r = _run(full, prompt, timeout)
     if r.returncode != 0:
         raise RuntimeError((r.stderr or r.stdout)[-300:])
     try:

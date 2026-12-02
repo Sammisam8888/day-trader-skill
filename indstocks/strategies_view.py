@@ -343,6 +343,17 @@ def pipeline(now: Optional[datetime] = None) -> dict:
         stage("learnings", "Strategy learnings", "Per-strategy learnings (16:10)", strat_ev, due_after=16 * 60 + 40),
         stage("sync", "Data sync", "Nightly copy to GitHub (00:00)", sync, due_after=None),
     ]
+    # 1 Dec 2026: the AI's login expired and every call failed while this strip said ok.
+    # A stage that ran but whose AI call failed since its last success is down, with why.
+    fail = next((r for r in reversed(rows) if r.get("event") in ("brain_unavailable", "agent_failed", "tuner_failed")), None)
+    good = last(lambda r: r.get("event") == "cli_usage")
+    if fail and (not good or str(fail.get("ts")) > str(good)):
+        why = str(fail.get("reason", ""))
+        hint = ("the AI's login on the box expired: run `claude setup-token` and paste the token in Controls"
+                if "login" in why and "limit" in why else why[:160])
+        for st in stages:
+            if st["key"] in ("ai", "tuner", "agent") and st["status"] != "idle":
+                st["status"], st["what"] = "down", f"AI calls failing: {hint}"
     for s in stages:
         if s["key"] == "orders":
             s["status"] = "ok" if s["last"] else ("idle" if not trading or hm < 9 * 60 + 35 else "late")

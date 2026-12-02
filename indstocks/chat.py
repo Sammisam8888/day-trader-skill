@@ -497,8 +497,10 @@ def _run_cli(prompt: str) -> str:
         raise RuntimeError("AI CLI not found on this box")
     cmd = ["sudo", "-u", CLI_USER, "-H", exe, "-p", prompt, "--output-format", "json",
            "--tools", ""]
-    r = subprocess.run(cmd, capture_output=True, text=True, timeout=CLI_TIMEOUT,
-                       cwd=f"/home/{CLI_USER}")
+    import brain
+    c, env = brain.with_token(cmd)
+    r = subprocess.run(c, capture_output=True, text=True, timeout=CLI_TIMEOUT,
+                       cwd=f"/home/{CLI_USER}", env=env)
     if r.returncode != 0:
         raise RuntimeError((r.stderr or r.stdout)[-300:])
     try:
