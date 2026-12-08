@@ -49,6 +49,9 @@ Models (recipe: what it does):
   liq_sweep          smart-money liquidity sweep: price runs through a pool of `touches` equal lows/highs
                      by sweep_pct (taking the stops there) and closes back inside within reclaim_bars: reverse
   liq_run            the same pools, but the break HOLDS for hold_bars: ride the stop-run, stop back inside
+  fcr                First Candle Rule: the 9:15-9:20 candle's high/low; a 1-minute break that leaves a fair
+                     value gap (min_gap_pct), a retest of the gap within retest_bars, entry on an engulfing
+                     candle there, stop behind it, target target_r x risk; one setup a day (from 9:21)
 
 Every recipe also has: enabled (0 = off for the day), invert (1 = take the opposite side of every
 signal), side (0 both, 1 long only, 2 short only).

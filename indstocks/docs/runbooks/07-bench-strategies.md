@@ -29,6 +29,7 @@ trader. No broker access at all (a test enforces it).
 | opening_drive_fade | Fade a large first-30-minute move |
 | **liq_sweep** (26 Nov) | Smart-money liquidity sweep: price runs through a pool of equal lows/highs (where retail stops sit) and snaps back inside: trade the reversal |
 | **liq_run** (26 Nov) | Same pools; the break holds: ride the stop-run |
+| **fcr** (9 Dec, owner's video) | First Candle Rule: 9:15-9:20 candle high/low; a 1-min break that leaves a fair value gap; retest of the gap; enter on an engulfing there, stop behind it, target 3R; one setup a day; may enter from 9:21 (`fcr`, `fcr_inv`, `fcr@ai`) |
 
 Every recipe also has `enabled`, `invert`, `side`. Copies that run every day: fixed
 defaults (`orb5`, `orb15`, `orb30`, `vwap_revert`, ...), inverted twins (`*_inv`), and
@@ -85,3 +86,10 @@ beat every single model after charges?
    follow it from the next decision on.
 3. Test it in `tests/test_strategies.py`, run the 20-day replay, deploy. Its journal
    folder appears on the first trade.
+
+## Testing a model on the recorded days
+
+`indstocks/research/bench_days.py` replays every recorded tape day through chosen models
+with the real Bench, read-only (no ledger, journals or summary). From the Actions tab:
+diagnose -> Run workflow -> `bench_test` = e.g. `fcr,fcr_inv,orb5`. It prints each day,
+each trade, and the totals.

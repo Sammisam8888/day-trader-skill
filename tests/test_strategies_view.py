@@ -48,7 +48,7 @@ class View(unittest.TestCase):
         names = [r["name"] for r in ov["strategies"]]
         import fno
         self.assertEqual(set(names), set(paper.MODELS) | {paper.AGENT, journal.AI} | set(fno.models_with_sleeves()))
-        self.assertEqual(len(names), 37 + 70, "35 models + the AI agent + the AI trader + a futures and an options sleeve per model")
+        self.assertEqual(len(names), 40 + 76, "38 models + the AI agent + the AI trader + a futures and an options sleeve per model")
         self.assertEqual(sv.kind_of(paper.AGENT), "ai_agent")
         top = ov["strategies"][0]
         self.assertEqual((top["name"], top["today"]["net"], top["target_days"], top["days"]), ("liq_sweep", 1012.4, 1, 2))

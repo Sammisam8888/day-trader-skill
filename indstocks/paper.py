@@ -62,6 +62,8 @@ def day_target() -> D:
     except ArithmeticError:
         return D(0)
 ENTRY_FROM, ENTRY_UNTIL, FLAT_AT = (9, 30), (14, 35), (14, 50)
+# Models whose setup forms right after the first 5-minute candle may enter from 9:21.
+EARLY_FROM, EARLY_MODELS = (9, 21), ("fcr", "fcr_inv", "fcr@ai")
 MAX_TRADES = 6          # per model per day: charges punish churn
 
 
@@ -431,11 +433,74 @@ def m_liq_run(bars, state, p) -> Signal:
     return None
 
 
+def m_fcr(bars, state, p) -> Signal:
+    """First Candle Rule (owner's video, 9 Dec): mark the 9:15-9:20 candle's high and low;
+    on 1-minute bars wait for a break of one of them that leaves a fair value gap (a wick
+    or a plain close is not enough); wait for price to come back into the gap; enter on an
+    engulfing candle there, stop behind the engulfing, target target_r x the risk. One
+    setup a day: the first break with a gap."""
+    if state.get("done"):
+        return None
+    day = [b for b in bars if _hm(b.start) >= (9, 15)]
+    first = [b for b in day if _hm(b.start) < (9, 20)]
+    if len(first) < 3 or len(day) < len(first) + 4:
+        return None
+    hi, lo = max(b.h for b in first), min(b.l for b in first)
+    if hi <= lo or (hi - lo) / lo * 100 > p["max_width_pct"]:
+        return None
+    seq, k0 = day, len(first)
+    setup = None
+    for i in range(max(2, k0), len(seq)):
+        a, b, c = seq[i - 2], seq[i - 1], seq[i]
+        if _hm(b.start) < (9, 20):
+            continue
+        min_gap = b.c * p["min_gap_pct"] / 100
+        if a.c <= hi < b.c and c.l - a.h > min_gap:
+            setup = ("B", a.h, c.l, i)                     # side, gap bottom, gap top, index of 3rd bar
+            break
+        if a.c >= lo > b.c and a.l - c.h > min_gap:
+            setup = ("S", c.h, a.l, i)
+            break
+    if setup is None:
+        return None
+    side, g_lo, g_hi, i = setup
+    window = seq[i + 1:i + 1 + int(p["retest_bars"])]
+    touched = False
+    for j, e in enumerate(window):
+        if (side == "B" and e.c < g_lo) or (side == "S" and e.c > g_hi):
+            state["done"] = True                          # closed through the gap: the setup failed
+            return None
+        if (side == "B" and e.l <= g_hi) or (side == "S" and e.h >= g_lo):
+            touched = True
+        if not touched or j == 0:
+            continue
+        prev = window[j - 1]
+        bull = e.c > e.o and prev.c < prev.o and e.c >= prev.o and e.o <= prev.c
+        bear = e.c < e.o and prev.c > prev.o and e.c <= prev.o and e.o >= prev.c
+        if side == "B" and bull and min(e.l, prev.l) <= g_hi:
+            if e is not bars[-1]:
+                state["done"] = True                      # the entry came and went without us
+                return None
+            state["done"] = True
+            stop = min(e.l, prev.l) * (1 - 0.0005)
+            return ("B", stop, e.c + p["target_r"] * (e.c - stop))
+        if side == "S" and bear and max(e.h, prev.h) >= g_lo:
+            if e is not bars[-1]:
+                state["done"] = True
+                return None
+            state["done"] = True
+            stop = max(e.h, prev.h) * (1 + 0.0005)
+            return ("S", stop, e.c - p["target_r"] * (stop - e.c))
+    if len(window) >= int(p["retest_bars"]):
+        state["done"] = True                              # no retest and engulfing in time
+    return None
+
+
 RECIPES: Dict[str, Callable] = {
     "orb": m_orb, "vwap_revert": m_vwap_revert, "vwap_trend": m_vwap_trend, "ema_cross": m_ema_cross,
     "rsi2": m_rsi2, "bollinger_fade": m_bollinger_fade, "squeeze_break": m_squeeze_break,
     "volume_burst": m_volume_burst, "opening_drive_fade": m_opening_drive_fade,
-    "liq_sweep": m_liq_sweep, "liq_run": m_liq_run,
+    "liq_sweep": m_liq_sweep, "liq_run": m_liq_run, "fcr": m_fcr,
 }
 KNOBS: Dict[str, Dict[str, tuple]] = {
     "orb": {"minutes": (15, 5, 30, "int"), "max_width_pct": (1.2, 0.4, 2.0, "f"),
@@ -454,6 +519,8 @@ KNOBS: Dict[str, Dict[str, tuple]] = {
                   "sweep_pct": (0.08, 0.02, 0.4, "f"), "reclaim_bars": (3, 1, 8, "int"), "target_r": (2.0, 1.0, 4.0, "f")},
     "liq_run": {"lookback": (60, 30, 150, "int"), "touches": (3, 2, 5, "int"), "tol_pct": (0.12, 0.04, 0.3, "f"),
                 "break_pct": (0.1, 0.03, 0.5, "f"), "hold_bars": (2, 1, 6, "int"), "target_r": (2.0, 1.0, 4.0, "f")},
+    "fcr": {"target_r": (3.0, 1.5, 5.0, "f"), "retest_bars": (30, 10, 90, "int"),
+            "min_gap_pct": (0.02, 0.0, 0.2, "f"), "max_width_pct": (2.5, 0.5, 4.0, "f")},
 }
 
 
@@ -535,13 +602,13 @@ MODELS: Dict[str, Callable] = {
     "vwap_revert": fixed("vwap_revert"), "vwap_trend": fixed("vwap_trend"), "ema_9_21": fixed("ema_cross"),
     "rsi2": fixed("rsi2"), "bollinger_fade": fixed("bollinger_fade"), "squeeze_break": fixed("squeeze_break"),
     "volume_burst": fixed("volume_burst"), "opening_drive_fade": fixed("opening_drive_fade"),
-    "liq_sweep": fixed("liq_sweep"), "liq_run": fixed("liq_run"),
+    "liq_sweep": fixed("liq_sweep"), "liq_run": fixed("liq_run"), "fcr": fixed("fcr"),
 }
 MODELS.update({
     "orb5_inv": fixed("orb", minutes=5, invert=1), "orb15_inv": fixed("orb", minutes=15, invert=1),
     "orb30_inv": fixed("orb", minutes=30, invert=1), "ema_9_21_inv": fixed("ema_cross", invert=1),
     **{f"{r}_inv": fixed(r, invert=1) for r in ("vwap_revert", "vwap_trend", "rsi2", "bollinger_fade",
-                                                 "squeeze_break", "volume_burst", "opening_drive_fade")},
+                                                 "squeeze_break", "volume_burst", "opening_drive_fade", "fcr")},
 })
 MODELS.update({f"{r}@ai": tuned(r) for r in RECIPES})
 
@@ -774,7 +841,7 @@ class Bench:
     def on_bar(self, sym: str, at: float) -> None:
         """A 1-minute bar closed for sym: ask every model."""
         hm = _hm(at)
-        if not (ENTRY_FROM <= hm < ENTRY_UNTIL):
+        if not (EARLY_FROM <= hm < ENTRY_UNTIL):
             return
         bars = self.series[sym].closed()
         if len(bars) < 5:
@@ -782,6 +849,8 @@ class Bench:
         px = bars[-1].c
         for m, fn in MODELS.items():
             if m in self.killed or (m, sym) in self.open:
+                continue
+            if hm < ENTRY_FROM and m not in EARLY_MODELS:
                 continue
             st = self.mstate.setdefault((m, sym), {})
             try:

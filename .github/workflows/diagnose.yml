@@ -6,6 +6,11 @@ name: diagnose
 
 on:
   workflow_dispatch:
+    inputs:
+      bench_test:
+        description: "optional: bench models to replay over the recorded tape days, read-only (e.g. fcr,fcr_inv,orb5)"
+        required: false
+        default: ""
 
 jobs:
   diagnose:
@@ -83,3 +88,12 @@ jobs:
           echo "== auto.service last run"; sudo journalctl -u auto.service -n 40 --no-pager | cut -c1-300
           echo "== fillmonitor"; sudo journalctl -u fillmonitor -n 15 --no-pager | cut -c1-300
           REMOTE
+      - name: Bench test over the recorded days (read-only)
+        if: ${{ inputs.bench_test != '' }}
+        env:
+          MODELS: ${{ inputs.bench_test }}
+        run: |
+          echo "$MODELS" | grep -qE '^[a-z0-9_@,]{1,200}$' || { echo "bad model list"; exit 1; }
+          ssh -o BatchMode=yes "${{ secrets.DEPLOY_USER }}@${{ secrets.DEPLOY_HOST }}" \
+            "cd /opt/indstocks/day-trader-skill && sudo nice -n 15 timeout 3300 python3 indstocks/research/bench_days.py $MODELS 30"
+
