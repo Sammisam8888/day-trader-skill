@@ -1,0 +1,88 @@
+{
+ "day_read": "A steady bullish trend day with about 28 minutes left. Nifty is +0.66% from open and Bank Nifty +0.74%, both at 0.92 of the day's range, with breadth 37/13, strong FII buying and private banks and financials leading. Spot sits just under the 26000 call wall on fading volume, so the priority is a few quick, reachable trades before the 14:50 flat.",
+ "models": {
+  "orb": {
+   "minutes": 30,
+   "max_width_pct": 1.5,
+   "target_x": 1.5,
+   "invert": 1,
+   "enabled": 0,
+   "why": "Late-day range trades are stale. The inverted twins now lose too (orb5/15/30_inv all negative despite high win rates), and fading the 30-minute range top fights a market breaking to day highs."
+  },
+  "vwap_revert": {
+   "band_sd": 2.5,
+   "stop_sd": 1.2,
+   "enabled": 0,
+   "why": "@ai has fallen to -2706 (2/8), the default is -2273 and the inverted twin -3426. Both sides bleed, so stretches from VWAP carry no edge today, only charges."
+  },
+  "bollinger_fade": {
+   "sd": 2.0,
+   "invert": 1,
+   "side": 0,
+   "why": "@ai is losing (-2273) as inverted long-only, while the inverted twin trading both sides wins +1574 (27/30). Follow band breaks in both directions, since dips at the highs also break."
+  },
+  "opening_drive_fade": {
+   "move_pct": 0.8,
+   "invert": 1,
+   "enabled": 0,
+   "why": "@ai is 0/2 (-1889) and this is a morning setup. Late signals after 11:50 carry little edge and only add charges."
+  },
+  "rsi2": {
+   "low": 5.0,
+   "high": 95.0,
+   "enabled": 0,
+   "why": "No edge either way: the default is -1641, the inverted twin -1733 and @ai -803 on 18 trades. It only adds charges into the close."
+  },
+  "volume_burst": {
+   "vol_x": 4.0,
+   "invert": 1,
+   "enabled": 0,
+   "why": "Both directions bleed: the default is -2096 and the inverted twin -198 on 9 trades each, and @ai is -720. Bursts carry no edge in this chop, only charges, so it is off for the rest of the day."
+  },
+  "vwap_trend": {
+   "confirm": 5,
+   "enabled": 1,
+   "stop_atr": 2.0,
+   "target_atr": 3.0,
+   "side": 1,
+   "why": "The trend edge is real (default +1169, inverted twin -4671). With under 30 minutes left, a 4 ATR target won't fill, so the target and stop are tighter to resolve before the flat."
+  },
+  "fcr": {
+   "target_r": 2.5,
+   "why": "The wide first candle on a gap day makes a 3R target less reachable."
+  },
+  "ema_cross": {
+   "enabled": 0,
+   "invert": 0,
+   "fast": 9,
+   "slow": 21,
+   "side": 1,
+   "stop_atr": 1.2,
+   "target_atr": 2.0,
+   "why": "@ai is -3320 on 11 trades. A fresh 5-minute crossover this late will not have time to develop, and it would trade into the call wall, adding only charges."
+  },
+  "squeeze_break": {
+   "enabled": 1,
+   "side": 1,
+   "target_atr": 2.0,
+   "why": "Still positive (default +1834, inverted twin -2619). Taking the upside breaks with a smaller target keeps them reachable before 14:50."
+  },
+  "liq_run": {
+   "enabled": 0,
+   "side": 1,
+   "touches": 3,
+   "hold_bars": 2,
+   "target_r": 1.5,
+   "why": "@ai is -1222 (1/3) and the default -1424 (9/30). Holds above the highs are failing near the call wall in thin volume, and too little time is left."
+  },
+  "liq_sweep": {
+   "touches": 4,
+   "reclaim_bars": 3,
+   "target_r": 1.2,
+   "side": 1,
+   "enabled": 0,
+   "why": "@ai is -575 and the default -706 with no edge. Too little time remains for a reversal setup to pay out after charges."
+  }
+ },
+ "at": "2026-12-11T14:22:05+05:30"
+}
