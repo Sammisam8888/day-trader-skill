@@ -3,15 +3,16 @@
   "rule": "When an ORB or day-break entry would fill more than 0.5% away from VWAP (or within 0.2% of the current day low/high in the trade direction) and market direction is MIXED, do not take the break. Wait for a pullback toward VWAP and enter on its rejection instead.",
   "scope": "entry",
   "created": "2026-11-13",
-  "updated": "2026-11-27",
-  "support": 3,
+  "updated": "2026-12-11",
+  "support": 4,
   "against": 1,
   "status": "active",
   "evidence": [
    "2026-11-13: SBIN S 09:39 sold at 1075.05 with VWAP at 1082.38, near the 1074.15 day low. It had a best open profit of Rs 16 and lost Rs 124.",
    "2026-11-25 (reinforce): ICICIBANK 09:53 filled at 1644.5, 0.57% above VWAP 1635.13, in a MIXED market. It took Rs 187 of heat, peaked at Rs 121 and netted Rs -26.82.",
    "2026-11-26 (contradict): Its 'within 0.2% of the day low/high in MIXED' clause blocks every ORB break by definition. It would have saved BHARTIARTL 09:35 (Rs -167) but also blocked HDFCBANK 09:32 (Rs +457). The deciding factor today was alignment with the news and FII tilt, not proximity to the extreme.",
-   "2026-11-27 (reinforce): SBIN 09:39: MIXED direction, stop-entry at the day high 0.51% above VWAP. It never reached 0.6R and lost the full Rs 218. Following L001 would have skipped it."
+   "2026-11-27 (reinforce): SBIN 09:39: MIXED direction, stop-entry at the day high 0.51% above VWAP. It never reached 0.6R and lost the full Rs 218. Following L001 would have skipped it.",
+   "2026-12-11 (reinforce): BHARTIARTL 09:30 (0.44% from VWAP) and RELIANCE 09:32 (0.46%) were within the 0.5% band on a MIXED day, and both breaks paid about Rs 71 net."
   ]
  },
  "L002": {
@@ -95,7 +96,7 @@
   "updated": "2026-11-16",
   "support": 1,
   "against": 0,
-  "status": "active",
+  "status": "retired",
   "evidence": [
    "2026-11-16: RELIANCE 11:57 short: at 12:10 the decider called the lower-high ladder broken but moved the stop from 1343.60 to 1342.10. Price peaked near 1343.0, short of the original stop, and the tightened stop was hit at 13:42 for -202.30 net, after the trade had been +138."
   ]
@@ -263,12 +264,13 @@
   "rule": "When 2 or more same-direction orb or day_break triggers fire within the same 5 minutes, treat them as one market signal. Take only the single candidate whose level is not at prior-day-low or prior-day-high confluence, and keep its planned risk at Rs 200 or less.",
   "scope": "market",
   "created": "2026-11-23",
-  "updated": "2026-11-23",
+  "updated": "2026-12-11",
   "support": 1,
-  "against": 0,
-  "status": "active",
+  "against": 1,
+  "status": "retired",
   "evidence": [
-   "2026-11-23: HDFCBANK, RELIANCE and BHARTIARTL triggered at 11:03-11:04 and all failed within 13 minutes on one bounce, for Rs -443 net."
+   "2026-11-23: HDFCBANK, RELIANCE and BHARTIARTL triggered at 11:03-11:04 and all failed within 13 minutes on one bounce, for Rs -443 net.",
+   "2026-12-11 (contradict): BHARTIARTL 09:30 and RELIANCE 09:32 were same-direction ORB longs within 5 minutes, neither at prior-day confluence. Following L020 would have skipped RELIANCE and forgone Rs 70.52 net. In the afternoon the rule limited the eight-trigger burst to one trade (NIFTYBEES 13:30), but that trade lost, so "
   ]
  },
  "L021": {
@@ -376,12 +378,13 @@
   "rule": "When market direction is MIXED but the advisory, news or FII tilt is positive (negative), take only ORB/day_break longs (shorts). Take no counter-tilt entry until direction itself reads DOWN (UP).",
   "scope": "market",
   "created": "2026-11-26",
-  "updated": "2026-11-26",
-  "support": 1,
+  "updated": "2026-12-11",
+  "support": 2,
   "against": 0,
   "status": "active",
   "evidence": [
-   "2026-11-26: BHARTIARTL short 09:35 against a positive tilt lost Rs 167, while HDFCBANK 09:32 and RELIANCE 10:37 longs with the tilt made Rs 781 net; the market later read UP."
+   "2026-11-26: BHARTIARTL short 09:35 against a positive tilt lost Rs 167, while HDFCBANK 09:32 and RELIANCE 10:37 longs with the tilt made Rs 781 net; the market later read UP.",
+   "2026-12-11 (reinforce): On a MIXED open with positive tilt, the only morning trades were ORB longs (BHARTIARTL 09:30, RELIANCE 09:32), and both closed profitably."
   ]
  },
  "L030": {
@@ -465,7 +468,7 @@
   "updated": "2026-11-30",
   "support": 1,
   "against": 1,
-  "status": "active",
+  "status": "retired",
   "evidence": [
    "2026-11-27: BHARTIARTL 13:21 re-entered at 26 qty (vs 17) at 2059.3, about 15 points (1.35x the earlier 11.1-point stop distance) past the 2074.4 exit, after much of the move was done. It lost Rs 174, nearly 4x the first trade's profit.",
    "2026-11-30 (contradict): LT 13:54: the trigger 4163.70 was 36.6 points beyond the earlier exit of 4127.10, more than 1.5x the earlier 11.9 stop distance, so L036 says skip. The trade went green right away (worst open loss Rs -1) and closed profitable."
@@ -475,12 +478,13 @@
   "rule": "Before sending any entry, restate in one line the exact action each cited lesson requires and check that the order matches it: order type (stop-entry vs wait-for-close), the risk field at or below the cap, and qty at or below any re-entry limit. If any cited lesson's action does not match the order, do not send it; fix the order or skip.",
   "scope": "entry",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
-  "support": 1,
+  "updated": "2026-12-11",
+  "support": 2,
   "against": 0,
   "status": "active",
   "evidence": [
-   "2026-11-30: LT 09:39 cited L035 but used the forbidden stop-entry (net -134.77). ICICIBANK 11:41 cited L016/L026 with risk 283.80 (net -185.91). Both losses came from cited lessons that were not actually applied."
+   "2026-11-30: LT 09:39 cited L035 but used the forbidden stop-entry (net -134.77). ICICIBANK 11:41 cited L016/L026 with risk 283.80 (net -185.91). Both losses came from cited lessons that were not actually applied.",
+   "2026-12-11 (reinforce): BHARTIARTL 09:30 (risk 252.70) and RELIANCE 09:32 (risk 264.00) both cited L016/L026 while exceeding Rs 200, and NIFTYBEES 13:30 cited L017 with risk only 3.2x charges. Cited lessons were not checked against the order, which is exactly the failure L037 targets."
   ]
  },
  "L038": {
@@ -529,6 +533,42 @@
   "status": "active",
   "evidence": [
    "2026-11-30: LT 13:54 was exited at 14:00 at about 0.58R (gross 46.80, net 21.72 below 25.08 charges) with structure intact and a 2.1R target still live."
+  ]
+ },
+ "L042": {
+  "rule": "After 13:00, when a day_break long (short) trigger is a day high (low) set 20+ minutes earlier at the end of an impulse leg and the latest 5-minute bars are pressing it without closing beyond, do not use a stop-entry. Enter only after a 5-minute bar closes beyond the level, with the stop beyond that bar's opposite extreme.",
+  "scope": "entry",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "support": 1,
+  "against": 0,
+  "status": "active",
+  "evidence": [
+   "2026-12-11: NIFTYBEES 13:30 used a stop-entry on the 13:05 day high after the 12:15-12:45 leg had ended. It filled at the top, never made more than Rs 1, and was stopped for Rs -81.58 net."
+  ]
+ },
+ "L043": {
+  "rule": "Set a long's (short's) target no further than 0.05% below (above) the prior-day high (low) when that level lies between entry and the planned target. If the reward to that capped target is under 1.5R, skip the trade.",
+  "scope": "exit",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "support": 1,
+  "against": 0,
+  "status": "active",
+  "evidence": [
+   "2026-12-11: NIFTYBEES 13:30 targeted 297.00, beyond the prior-day high near 296.74, so the plan assumed a run through overhead supply late in the day. The trade had no room to work."
+  ]
+ },
+ "L044": {
+  "rule": "Before 09:45, a second same-direction ORB trade within 5 minutes of the first is allowed despite L020 only if the two are in different sectors, each plan risk field is at or below Rs 200, and combined open planned risk is at or below Rs 400. Otherwise take only the first.",
+  "scope": "sizing",
+  "created": "2026-12-11",
+  "updated": "2026-12-11",
+  "support": 1,
+  "against": 0,
+  "status": "active",
+  "evidence": [
+   "2026-12-11: BHARTIARTL 09:30 and RELIANCE 09:32 both worked, but they were sized at Rs 252.70 and Rs 264.00 (Rs 516.70 combined). Both trades were fine; the oversizing was the risk."
   ]
  }
 }
