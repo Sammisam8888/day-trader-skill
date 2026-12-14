@@ -1,0 +1,82 @@
+{
+ "day_read": "This is a mildly bearish, low-volume range day. NIFTY is -0.37% and BankNifty -0.63%, both sitting near the lows of a roughly 0.95% range, with PSU banks dragging. Breakouts keep failing (plain ORB has 0 wins in 15 trades, inverted ORB has won every trade) and VWAP mean reversion is the clear winner, so keep fading and cut anything that churns.",
+ "models": {
+  "orb": {
+   "minutes": 30,
+   "max_width_pct": 1.0,
+   "target_x": 1.5,
+   "enabled": 1,
+   "invert": 1,
+   "why": "The inverted ORB copies are 24 for 24 today, so keep fading breaks. Few signals are left this late, but those that come should be faded."
+  },
+  "vwap_trend": {
+   "confirm": 4,
+   "enabled": 0,
+   "why": "34-trade churn on both the plain and inverted copies and both are net negative. There is no trend to ride."
+  },
+  "ema_cross": {
+   "fast": 9,
+   "slow": 26,
+   "enabled": 0,
+   "why": "Crossovers whipsaw in a pinned, thin range and only add charges."
+  },
+  "volume_burst": {
+   "vol_x": 3.5,
+   "body_atr": 1.5,
+   "enabled": 0,
+   "why": "Volume is nearly dead and every copy is losing, so it would only pay charges."
+  },
+  "liq_run": {
+   "hold_bars": 3,
+   "break_pct": 0.15,
+   "side": 2,
+   "enabled": 0,
+   "why": "2 wins in 12 trades and losing on the bench. In a range, the stop-runs do not hold."
+  },
+  "liq_sweep": {
+   "reclaim_bars": 3,
+   "target_r": 1.5,
+   "side": 0,
+   "sweep_pct": 0.12,
+   "enabled": 0,
+   "why": "Still losing on the bench (-998, 2 wins in 7). Keep it off."
+  },
+  "bollinger_fade": {
+   "sd": 2.4,
+   "enabled": 0,
+   "why": "The plain copy has 0 wins in 5 trades and @ai lost its only trade at sd 2.4. The inverted copy's edge is tiny after charges, so it is not worth trading."
+  },
+  "opening_drive_fade": {
+   "move_pct": 0.6,
+   "why": "The early range is small (about 0.47%), so lower the threshold slightly so a modest drive can still qualify."
+  },
+  "fcr": {
+   "enabled": 0,
+   "why": "Today's setup is spent and lost Rs 2,011 over 4 trades; the inverted copy lost too, so stop paying charges on it."
+  },
+  "squeeze_break": {
+   "squeeze": 1.5,
+   "target_atr": 3.0,
+   "stop_atr": 1.5,
+   "enabled": 0,
+   "side": 2,
+   "why": "@ai is down Rs 1,121 over 5 trades and the inverted copy is also negative. Volume is thin into the afternoon on a range day, so a late squeeze break is more likely to fake out than to run. Save the ch"
+  },
+  "vwap_revert": {
+   "band_sd": 2.0,
+   "stop_sd": 1.0,
+   "enabled": 1,
+   "invert": 0,
+   "side": 0,
+   "why": "This is the day's best performer and its inverted twin is the worst at -4,167. Price is pinned between the 25800 put wall and VWAP, so leave it unchanged."
+  },
+  "rsi2": {
+   "low": 5.0,
+   "high": 95.0,
+   "side": 2,
+   "enabled": 0,
+   "why": "The plain, inverted and @ai copies are all negative. There is no edge in this range."
+  }
+ },
+ "at": "2026-12-14T13:22:00+05:30"
+}
