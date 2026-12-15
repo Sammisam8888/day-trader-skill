@@ -1,0 +1,78 @@
+{
+ "day_read": "Expiry-day pinned range: Nifty is up 0.37% from the open inside a 0.79% range and sits between the 25900 put wall and the 26000 call wall. BankNifty is flat on a 1.27% range, VIX is falling and tape volume is 0.24-0.52x, so fades and sweeps work while trend and burst models bleed. With 28 minutes left, fewer trades is better.",
+ "models": {
+  "orb": {
+   "minutes": 30,
+   "max_width_pct": 1.5,
+   "target_x": 1.2,
+   "invert": 1,
+   "stop_frac": 0.5,
+   "enabled": 0,
+   "why": "The opening-range setups are long past. Any late trigger in a 0.02x-volume tape is noise that would not cover charges."
+  },
+  "vwap_trend": {
+   "confirm": 4,
+   "side": 1,
+   "enabled": 0,
+   "why": "Stays off. The pin and thin volume leave too little time for a VWAP trend to beat charges."
+  },
+  "ema_cross": {
+   "side": 1,
+   "stop_atr": 2.0,
+   "enabled": 0,
+   "why": "Crossovers whipsaw in a low-volume pinned range."
+  },
+  "rsi2": {
+   "low": 6.0,
+   "side": 0,
+   "high": 94.0,
+   "enabled": 0,
+   "why": "Stays off. The default is -5552, and the @ai copy is also negative."
+  },
+  "vwap_revert": {
+   "band_sd": 2.5,
+   "enabled": 0,
+   "why": "@ai is -1368 on 8 trades. With about 1.5h left in a thin tape, the default's edge is not worth re-enabling."
+  },
+  "bollinger_fade": {
+   "sd": 2.5,
+   "enabled": 1,
+   "invert": 1,
+   "side": 0,
+   "why": "Stays inverted (@ai +1036, 9 of 11 wins). A slightly wider band limits late, charge-heavy trades in this thin tape."
+  },
+  "opening_drive_fade": {
+   "move_pct": 0.6,
+   "retrace": 0.6,
+   "side": 0,
+   "why": "Unchanged. It is 9 for 10 and its setup window is past."
+  },
+  "volume_burst": {
+   "vol_x": 4.0,
+   "enabled": 0,
+   "why": "Stays off. Volume is 0.24-0.52x, so bursts are noise, and the default is -4695."
+  },
+  "liq_run": {
+   "hold_bars": 3,
+   "enabled": 0,
+   "why": "Keep off. The default is -2097 on 16 trades. Stop-runs are not holding in this range."
+  },
+  "fcr": {
+   "target_r": 2.0,
+   "why": "Unchanged. It beats the default, and its one setup a day is already taken."
+  },
+  "liq_sweep": {
+   "touches": 3,
+   "sweep_pct": 0.1,
+   "reclaim_bars": 2,
+   "target_r": 1.2,
+   "enabled": 1,
+   "why": "Best @ai copy at +2080 and the range is pinned. A slightly smaller target and a faster reclaim help late reversals pay out before the 14:50 square-off."
+  },
+  "squeeze_break": {
+   "enabled": 0,
+   "why": "Stays off. Late squeezes break falsely in low volume, and the default and inverted copies conflict."
+  }
+ },
+ "at": "2026-12-15T14:22:15+05:30"
+}

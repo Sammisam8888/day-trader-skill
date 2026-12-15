@@ -1,5 +1,5 @@
 {
- "day_read": "This is a mildly bearish, low-volume range day. NIFTY is -0.37% and BankNifty -0.63%, both sitting near the lows of a roughly 0.95% range, with PSU banks dragging. Breakouts keep failing (plain ORB has 0 wins in 15 trades, inverted ORB has won every trade) and VWAP mean reversion is the clear winner, so keep fading and cut anything that churns.",
+ "day_read": "This is a range day with a mild bearish tilt. Nifty is -0.45% inside a narrow 0.96% range and sits near the low (0.07), breadth is weak at 17/33, and the PSU-bank selloff is the drag. Breakouts keep failing: plain ORB is 0 for 15 and inverted ORB is 24 for 24. Fades of VWAP stretches lead the bench. With about 28 minutes left, the edge is in few, selective mean-reversion trades, not new entries el",
  "models": {
   "orb": {
    "minutes": 30,
@@ -7,7 +7,8 @@
    "target_x": 1.5,
    "enabled": 1,
    "invert": 1,
-   "why": "The inverted ORB copies are 24 for 24 today, so keep fading breaks. Few signals are left this late, but those that come should be faded."
+   "side": 0,
+   "why": "Inverted ORB copies are still 24 for 24 today, so keep fading any late range break. Unchanged."
   },
   "vwap_trend": {
    "confirm": 4,
@@ -44,7 +45,7 @@
   "bollinger_fade": {
    "sd": 2.4,
    "enabled": 0,
-   "why": "The plain copy has 0 wins in 5 trades and @ai lost its only trade at sd 2.4. The inverted copy's edge is tiny after charges, so it is not worth trading."
+   "why": "@ai is slightly positive, but the plain and inverted copies are both negative and volume is too thin for the edge to beat charges in the last hour. Kept off."
   },
   "opening_drive_fade": {
    "move_pct": 0.6,
@@ -68,7 +69,7 @@
    "enabled": 1,
    "invert": 0,
    "side": 0,
-   "why": "This is the day's best performer and its inverted twin is the worst at -4,167. Price is pinned between the 25800 put wall and VWAP, so leave it unchanged."
+   "why": "This is the best plain model today (+2,586, also +2,586 on @ai) and its inverted twin is the worst, which confirms the range. Price is pinned near the day low, just above the 25,800 put wall, so longs"
   },
   "rsi2": {
    "low": 5.0,
@@ -78,5 +79,5 @@
    "why": "The plain, inverted and @ai copies are all negative. There is no edge in this range."
   }
  },
- "at": "2026-12-14T13:22:00+05:30"
+ "at": "2026-12-14T14:22:30+05:30"
 }

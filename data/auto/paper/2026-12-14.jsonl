@@ -1150,3 +1150,362 @@
 {"ev":"open","t":1797235693.0,"model":"vwap_trend","symbol":"LT","side":"S","qty":8,"entry":4163.65,"stop":4167.54,"target":4156.03}
 {"ev":"close","t":1797235733.4,"model":"vwap_trend","symbol":"ICICIBANK","side":"B","qty":276,"entry":1672.75,"exit":1670.15,"net":"-892.83","why":"stop"}
 {"ev":"close","t":1797235733.4,"model":"vwap_trend_inv","symbol":"ICICIBANK","side":"S","qty":82,"entry":1672.65,"exit":1670.25,"net":"136.41","why":"target"}
+{"ev":"open","t":1797235771.4,"model":"vwap_trend","symbol":"RELIANCE","side":"S","qty":297,"entry":1283.05,"stop":1284.73,"target":1279.84}
+{"ev":"open","t":1797235771.4,"model":"vwap_trend_inv","symbol":"RELIANCE","side":"B","qty":107,"entry":1283.15,"stop":1279.84,"target":1284.73}
+{"ev":"open","t":1797235771.4,"model":"vwap_trend","symbol":"HDFCBANK","side":"S","qty":93,"entry":870.35,"stop":871.25,"target":868.71}
+{"ev":"open","t":1797235813.6,"model":"ema_9_21_inv","symbol":"ICICIBANK","side":"S","qty":73,"entry":1670.75,"stop":1676.02,"target":1668.19}
+{"ev":"open","t":1797235813.6,"model":"ai_agent","symbol":"ICICIBANK","side":"S","qty":22,"entry":1670.75,"stop":1676.02,"target":1668.19,"src":"ema_9_21_inv","risk_x":0.5}
+{"ev":"open","t":1797235813.6,"model":"bollinger_fade_inv","symbol":"NTPC","side":"S","qty":354,"entry":319.24,"stop":320.54,"target":318.73}
+{"ev":"open","t":1797235894.8,"model":"bollinger_fade","symbol":"ITC","side":"B","qty":896,"entry":299.36,"stop":298.99,"target":300.13}
+{"ev":"close","t":1797235894.8,"model":"ema_9_21","symbol":"TECHM","side":"B","qty":123,"entry":959.4,"exit":957.8,"net":"-250.37","why":"stop"}
+{"ev":"close","t":1797235894.8,"model":"ema_9_21_inv","symbol":"TECHM","side":"S","qty":127,"entry":959.3,"exit":957.9,"net":"122.84","why":"target"}
+{"ev":"close","t":1797235935.4,"model":"rsi2","symbol":"INFY","side":"S","qty":184,"entry":1190.55,"exit":1188.75,"net":"241.77","why":"target"}
+{"ev":"close","t":1797235935.4,"model":"rsi2_inv","symbol":"INFY","side":"B","qty":184,"entry":1190.65,"exit":1188.65,"net":"-457.35","why":"stop"}
+{"ev":"close","t":1797235935.4,"model":"bollinger_fade","symbol":"ONGC","side":"B","qty":476,"entry":219.32,"exit":219.1,"net":"-153.49","why":"stop"}
+{"ev":"open","t":1797235935.4,"model":"vwap_revert_inv","symbol":"WIPRO","side":"S","qty":4,"entry":196.64,"stop":198.14,"target":195.95}
+{"ev":"open","t":1797236128.1,"model":"rsi2","symbol":"RELIANCE","side":"B","qty":172,"entry":1283.25,"stop":1281.07,"target":1285.33}
+{"ev":"open","t":1797236128.1,"model":"rsi2_inv","symbol":"RELIANCE","side":"S","qty":172,"entry":1283.15,"stop":1285.33,"target":1281.07}
+{"ev":"close","t":1797236128.1,"model":"bollinger_fade","symbol":"SBIN","side":"S","qty":113,"entry":1120.75,"exit":1122.05,"net":"-203.59","why":"stop"}
+{"ev":"open","t":1797236128.1,"model":"bollinger_fade","symbol":"SBIN","side":"S","qty":206,"entry":1121.25,"stop":1122.31,"target":1119.05}
+{"ev":"open","t":1797236128.1,"model":"ema_9_21","symbol":"AXISBANK","side":"B","qty":81,"entry":1465.05,"stop":1462.22,"target":1470.55}
+{"ev":"open","t":1797236128.1,"model":"ema_9_21_inv","symbol":"AXISBANK","side":"S","qty":84,"entry":1464.95,"stop":1470.55,"target":1462.22}
+{"ev":"close","t":1797236128.1,"model":"vwap_trend","symbol":"LT","side":"S","qty":8,"entry":4163.65,"exit":4168.85,"net":"-65.22","why":"stop"}
+{"ev":"open","t":1797236128.1,"model":"vwap_trend","symbol":"TECHM","side":"B","qty":35,"entry":958.75,"stop":957.58,"target":960.95}
+{"ev":"target","t":1797236133.0,"model":"opening_drive_fade@ai","day":"1020.45"}
+{"ev":"close","t":1797236289.8,"model":"volume_burst","symbol":"TITAN","side":"B","qty":66,"entry":4764.75,"exit":4758.95,"net":"-505.95","why":"stop"}
+{"ev":"close","t":1797236289.8,"model":"volume_burst_inv","symbol":"TITAN","side":"S","qty":34,"entry":4764.65,"exit":4759.05,"net":"121.20","why":"target"}
+{"ev":"close","t":1797236289.8,"model":"volume_burst_inv","symbol":"ADANIENT","side":"S","qty":46,"entry":2480.55,"exit":2476.55,"net":"131.76","why":"target"}
+{"ev":"open","t":1797236367.5,"model":"volume_burst","symbol":"TITAN","side":"B","qty":66,"entry":4765.85,"stop":4759.0,"target":4779.4}
+{"ev":"open","t":1797236367.5,"model":"volume_burst_inv","symbol":"TITAN","side":"S","qty":36,"entry":4765.75,"stop":4779.4,"target":4759.0}
+{"ev":"open","t":1797236641.7,"model":"opening_drive_fade","symbol":"BHARTIARTL","side":"B","qty":33,"entry":2009.45,"stop":1994.3,"target":2024.0}
+{"ev":"open","t":1797236641.7,"model":"opening_drive_fade_inv","symbol":"BHARTIARTL","side":"S","qty":34,"entry":2009.35,"stop":2024.0,"target":1994.3}
+{"ev":"open","t":1797236641.7,"model":"opening_drive_fade@ai","symbol":"BHARTIARTL","side":"B","qty":33,"entry":2009.45,"stop":1994.3,"target":2024.0}
+{"ev":"open","t":1797236641.7,"model":"vwap_trend","symbol":"BEL","side":"S","qty":1,"entry":425.14,"stop":425.64,"target":424.16}
+{"ev":"close","t":1797236726.0,"model":"bollinger_fade","symbol":"NTPC","side":"B","qty":1,"entry":319.46,"exit":318.84,"net":"-0.97","why":"stop"}
+{"ev":"close","t":1797236726.0,"model":"liq_run","symbol":"POWERGRID","side":"B","qty":427,"entry":267.41,"exit":266.74,"net":"-338.28","why":"stop"}
+{"ev":"close","t":1797236726.0,"model":"liq_sweep","symbol":"COALINDIA","side":"B","qty":1,"entry":387.36,"exit":386.59,"net":"-1.19","why":"stop"}
+{"ev":"close","t":1797236765.5,"model":"rsi2","symbol":"RELIANCE","side":"B","qty":172,"entry":1283.25,"exit":1280.95,"net":"-485.52","why":"stop"}
+{"ev":"close","t":1797236765.5,"model":"rsi2_inv","symbol":"RELIANCE","side":"S","qty":172,"entry":1283.15,"exit":1281.05,"net":"271.19","why":"target"}
+{"ev":"open","t":1797236765.5,"model":"liq_run","symbol":"HINDUNILVR","side":"S","qty":52,"entry":2171.65,"stop":2177.0,"target":2161.1}
+{"ev":"open","t":1797236765.5,"model":"rsi2","symbol":"WIPRO","side":"S","qty":1123,"entry":197.24,"stop":197.61,"target":196.89}
+{"ev":"open","t":1797236765.5,"model":"rsi2_inv","symbol":"WIPRO","side":"B","qty":1123,"entry":197.26,"stop":196.89,"target":197.61}
+{"ev":"close","t":1797236807.4,"model":"ema_9_21","symbol":"HDFCBANK","side":"B","qty":117,"entry":871.75,"exit":869.7,"net":"-287.73","why":"stop"}
+{"ev":"close","t":1797236807.4,"model":"ema_9_21_inv","symbol":"HDFCBANK","side":"S","qty":131,"entry":871.65,"exit":869.8,"net":"190.08","why":"target"}
+{"ev":"close","t":1797236807.4,"model":"liq_run","symbol":"TATASTEEL","side":"S","qty":4,"entry":161.58,"exit":160.66,"net":"3.00","why":"target"}
+{"ev":"close","t":1797236807.4,"model":"vwap_trend_inv","symbol":"ONGC","side":"B","qty":508,"entry":219.38,"exit":218.86,"net":"-315.38","why":"stop"}
+{"ev":"close","t":1797236807.4,"model":"volume_burst","symbol":"COALINDIA","side":"B","qty":471,"entry":387.56,"exit":386.39,"net":"-627.41","why":"stop"}
+{"ev":"close","t":1797236807.4,"model":"volume_burst_inv","symbol":"COALINDIA","side":"S","qty":236,"entry":387.54,"exit":386.41,"net":"222.49","why":"target"}
+{"ev":"close","t":1797236807.4,"model":"volume_burst@ai","symbol":"COALINDIA","side":"B","qty":471,"entry":387.56,"exit":386.39,"net":"-627.41","why":"stop"}
+{"ev":"open","t":1797236847.0,"model":"volume_burst_inv","symbol":"SUNPHARMA","side":"B","qty":100,"entry":1983.55,"stop":1979.1,"target":1985.7}
+{"ev":"open","t":1797236847.0,"model":"volume_burst","symbol":"HINDALCO","side":"S","qty":198,"entry":923.4,"stop":924.05,"target":922.25}
+{"ev":"open","t":1797236885.3,"model":"liq_run","symbol":"ITC","side":"S","qty":6,"entry":299.34,"stop":299.99,"target":298.06}
+{"ev":"close","t":1797236885.3,"model":"volume_burst","symbol":"TITAN","side":"B","qty":66,"entry":4765.85,"exit":4757.65,"net":"-664.34","why":"stop"}
+{"ev":"close","t":1797236885.3,"model":"volume_burst_inv","symbol":"TITAN","side":"S","qty":36,"entry":4765.75,"exit":4757.75,"net":"215.42","why":"target"}
+{"ev":"open","t":1797236885.3,"model":"vwap_trend_inv","symbol":"BEL","side":"B","qty":264,"entry":425.01,"stop":424.04,"target":425.48}
+{"ev":"open","t":1797236961.7,"model":"volume_burst","symbol":"HDFCBANK","side":"B","qty":362,"entry":870.65,"stop":869.65,"target":872.5}
+{"ev":"open","t":1797236961.7,"model":"volume_burst_inv","symbol":"HDFCBANK","side":"S","qty":197,"entry":870.55,"stop":872.5,"target":869.65}
+{"ev":"close","t":1797236961.7,"model":"liq_sweep","symbol":"KOTAKBANK","side":"B","qty":2,"entry":517.95,"exit":520.45,"net":"3.91","why":"target"}
+{"ev":"open","t":1797237001.5,"model":"ema_9_21","symbol":"RELIANCE","side":"S","qty":79,"entry":1280.95,"stop":1283.04,"target":1276.92}
+{"ev":"open","t":1797237001.5,"model":"ema_9_21_inv","symbol":"RELIANCE","side":"B","qty":89,"entry":1281.05,"stop":1276.92,"target":1283.04}
+{"ev":"close","t":1797237001.5,"model":"volume_burst","symbol":"SUNPHARMA","side":"S","qty":1,"entry":1985.05,"exit":1987.55,"net":"-4.62","why":"stop"}
+{"ev":"close","t":1797237001.5,"model":"volume_burst_inv","symbol":"SUNPHARMA","side":"B","qty":100,"entry":1983.55,"exit":1987.45,"net":"307.78","why":"target"}
+{"ev":"close","t":1797237041.7,"model":"vwap_trend","symbol":"HDFCBANK","side":"S","qty":93,"entry":870.35,"exit":871.55,"net":"-152.09","why":"stop"}
+{"ev":"close","t":1797237041.7,"model":"ema_9_21","symbol":"NTPC","side":"S","qty":873,"entry":319.84,"exit":318.71,"net":"875.77","why":"target"}
+{"ev":"close","t":1797237041.7,"model":"ema_9_21_inv","symbol":"NTPC","side":"B","qty":440,"entry":319.86,"exit":318.69,"net":"-576.33","why":"stop"}
+{"ev":"close","t":1797237041.7,"model":"bollinger_fade_inv","symbol":"NTPC","side":"S","qty":354,"entry":319.24,"exit":318.71,"net":"135.77","why":"target"}
+{"ev":"open","t":1797237079.0,"model":"bollinger_fade","symbol":"POWERGRID","side":"B","qty":1,"entry":266.71,"stop":266.41,"target":267.3}
+{"ev":"close","t":1797237079.0,"model":"opening_drive_fade","symbol":"COALINDIA","side":"B","qty":1,"entry":388.01,"exit":386.34,"net":"-2.09","why":"stop"}
+{"ev":"close","t":1797237079.0,"model":"opening_drive_fade@ai","symbol":"COALINDIA","side":"B","qty":93,"entry":388.01,"exit":386.34,"net":"-179.85","why":"stop"}
+{"ev":"close","t":1797237114.6,"model":"vwap_trend","symbol":"ONGC","side":"S","qty":9,"entry":219.34,"exit":218.82,"net":"2.60","why":"target"}
+{"ev":"open","t":1797237150.1,"model":"vwap_trend","symbol":"LT","side":"B","qty":19,"entry":4167.35,"stop":4165.09,"target":4171.71}
+{"ev":"open","t":1797237150.1,"model":"liq_sweep","symbol":"ITC","side":"B","qty":5,"entry":299.81,"stop":299.2,"target":301.0}
+{"ev":"open","t":1797237150.1,"model":"orb30","symbol":"COALINDIA","side":"S","qty":21,"entry":386.29,"stop":388.43,"target":378.0}
+{"ev":"open","t":1797237150.1,"model":"orb30_inv","symbol":"COALINDIA","side":"B","qty":60,"entry":386.31,"stop":378.0,"target":388.43}
+{"ev":"open","t":1797237150.1,"model":"ai_agent","symbol":"COALINDIA","side":"B","qty":2,"entry":386.31,"stop":378.0,"target":388.43,"src":"orb30_inv","risk_x":0.5}
+{"ev":"close","t":1797237225.1,"model":"volume_burst","symbol":"HINDALCO","side":"S","qty":198,"entry":923.4,"exit":924.15,"net":"-225.12","why":"stop"}
+{"ev":"close","t":1797237333.6,"model":"rsi2","symbol":"AXISBANK","side":"S","qty":119,"entry":1463.05,"exit":1466.05,"net":"-430.54","why":"stop"}
+{"ev":"close","t":1797237333.6,"model":"rsi2_inv","symbol":"AXISBANK","side":"B","qty":119,"entry":1463.15,"exit":1465.95,"net":"259.59","why":"target"}
+{"ev":"close","t":1797237333.6,"model":"bollinger_fade_inv","symbol":"BHARTIARTL","side":"B","qty":45,"entry":2007.15,"exit":2010.45,"net":"104.64","why":"target"}
+{"ev":"open","t":1797237333.6,"model":"ema_9_21","symbol":"BEL","side":"S","qty":659,"entry":424.99,"stop":425.55,"target":423.91}
+{"ev":"open","t":1797237333.6,"model":"ema_9_21_inv","symbol":"BEL","side":"B","qty":331,"entry":425.01,"stop":423.91,"target":425.55}
+{"ev":"open","t":1797237371.2,"model":"rsi2","symbol":"ULTRACEMCO","side":"B","qty":14,"entry":12175.05,"stop":12161.95,"target":12188.05}
+{"ev":"open","t":1797237371.2,"model":"rsi2_inv","symbol":"ULTRACEMCO","side":"S","qty":14,"entry":12174.95,"stop":12188.05,"target":12161.95}
+{"ev":"open","t":1797237371.2,"model":"squeeze_break_inv","symbol":"TECHM","side":"S","qty":152,"entry":960.55,"stop":963.68,"target":959.06}
+{"ev":"open","t":1797237371.2,"model":"rsi2","symbol":"TRENT","side":"S","qty":1,"entry":3164.55,"stop":3171.62,"target":3157.58}
+{"ev":"open","t":1797237371.2,"model":"rsi2_inv","symbol":"TRENT","side":"B","qty":1,"entry":3164.65,"stop":3157.58,"target":3171.62}
+{"ev":"open","t":1797237449.7,"model":"volume_burst","symbol":"ULTRACEMCO","side":"S","qty":15,"entry":12172.95,"stop":12181.0,"target":12157.0}
+{"ev":"open","t":1797237601.3,"model":"bollinger_fade_inv","symbol":"HCLTECH","side":"B","qty":133,"entry":1529.35,"stop":1525.89,"target":1530.99}
+{"ev":"close","t":1797237601.3,"model":"vwap_trend","symbol":"BEL","side":"S","qty":1,"entry":425.14,"exit":424.16,"net":"0.52","why":"target"}
+{"ev":"close","t":1797237639.6,"model":"vwap_trend","symbol":"RELIANCE","side":"S","qty":297,"entry":1283.05,"exit":1279.75,"net":"833.29","why":"target"}
+{"ev":"close","t":1797237639.6,"model":"vwap_trend_inv","symbol":"RELIANCE","side":"B","qty":107,"entry":1283.15,"exit":1279.65,"net":"-434.84","why":"stop"}
+{"ev":"close","t":1797237639.6,"model":"squeeze_break_inv","symbol":"TECHM","side":"S","qty":152,"entry":960.55,"exit":958.95,"net":"179.67","why":"target"}
+{"ev":"open","t":1797237677.3,"model":"vwap_trend","symbol":"ICICIBANK","side":"S","qty":230,"entry":1670.35,"stop":1671.51,"target":1668.17}
+{"ev":"close","t":1797237677.3,"model":"vwap_revert_inv","symbol":"INFY","side":"S","qty":53,"entry":1188.15,"exit":1184.95,"net":"135.48","why":"target"}
+{"ev":"open","t":1797237677.3,"model":"volume_burst","symbol":"INFY","side":"S","qty":1,"entry":1185.45,"stop":1189.8,"target":1176.9}
+{"ev":"open","t":1797237677.3,"model":"vwap_revert_inv","symbol":"INFY","side":"S","qty":53,"entry":1185.45,"stop":1194.3,"target":1181.28}
+{"ev":"open","t":1797237677.3,"model":"volume_burst_inv","symbol":"INFY","side":"B","qty":57,"entry":1185.55,"stop":1176.9,"target":1189.8}
+{"ev":"open","t":1797237677.3,"model":"volume_burst_inv","symbol":"TCS","side":"B","qty":50,"entry":2617.05,"stop":2612.2,"target":2619.4}
+{"ev":"close","t":1797237677.3,"model":"bollinger_fade_inv","symbol":"HCLTECH","side":"B","qty":133,"entry":1529.35,"exit":1524.85,"net":"-682.22","why":"stop"}
+{"ev":"close","t":1797237719.8,"model":"volume_burst_inv","symbol":"ADANIPORTS","side":"S","qty":70,"entry":1857.15,"exit":1853.15,"net":"222.15","why":"target"}
+{"ev":"close","t":1797237758.0,"model":"vwap_trend","symbol":"ICICIBANK","side":"S","qty":230,"entry":1670.35,"exit":1671.85,"net":"-493.01","why":"stop"}
+{"ev":"close","t":1797237870.7,"model":"vwap_trend","symbol":"LT","side":"B","qty":19,"entry":4167.35,"exit":4162.95,"net":"-123.44","why":"stop"}
+{"ev":"open","t":1797237870.7,"model":"volume_burst_inv","symbol":"BAJFINANCE","side":"B","qty":118,"entry":1095.15,"stop":1091.1,"target":1097.1}
+{"ev":"close","t":1797237870.7,"model":"bollinger_fade_inv","symbol":"TITAN","side":"B","qty":20,"entry":4766.45,"exit":4752.75,"net":"-319.50","why":"stop"}
+{"ev":"open","t":1797237870.7,"model":"vwap_trend","symbol":"ADANIPORTS","side":"S","qty":244,"entry":1853.75,"stop":1855.79,"target":1849.81}
+{"ev":"open","t":1797237870.7,"model":"vwap_trend_inv","symbol":"ADANIPORTS","side":"B","qty":74,"entry":1853.85,"stop":1849.81,"target":1855.79}
+{"ev":"close","t":1797237870.7,"model":"vwap_trend_inv","symbol":"TECHM","side":"S","qty":54,"entry":959.45,"exit":957.05,"net":"99.46","why":"target"}
+{"ev":"close","t":1797237870.7,"model":"vwap_trend","symbol":"TECHM","side":"B","qty":35,"entry":958.75,"exit":956.95,"net":"-86.68","why":"stop"}
+{"ev":"close","t":1797237870.7,"model":"vwap_trend_inv","symbol":"BEL","side":"B","qty":264,"entry":425.01,"exit":423.59,"net":"-426.34","why":"stop"}
+{"ev":"close","t":1797237870.7,"model":"ema_9_21","symbol":"BEL","side":"S","qty":659,"entry":424.99,"exit":423.61,"net":"798.41","why":"target"}
+{"ev":"close","t":1797237870.7,"model":"ema_9_21_inv","symbol":"BEL","side":"B","qty":331,"entry":425.01,"exit":423.59,"net":"-531.54","why":"stop"}
+{"ev":"open","t":1797237911.7,"model":"bollinger_fade_inv","symbol":"RELIANCE","side":"S","qty":194,"entry":1279.55,"stop":1282.12,"target":1278.34}
+{"ev":"close","t":1797237911.7,"model":"liq_run@ai","symbol":"INFY","side":"S","qty":74,"entry":1196.35,"exit":1180.05,"net":"1163.10","why":"target"}
+{"ev":"close","t":1797237911.7,"model":"vwap_revert_inv","symbol":"INFY","side":"S","qty":53,"entry":1185.45,"exit":1180.05,"net":"252.14","why":"target"}
+{"ev":"open","t":1797237911.7,"model":"vwap_revert_inv","symbol":"INFY","side":"S","qty":46,"entry":1183.45,"stop":1194.16,"target":1179.16}
+{"ev":"open","t":1797237911.7,"model":"bollinger_fade_inv","symbol":"INFY","side":"S","qty":42,"entry":1183.45,"stop":1189.93,"target":1181.78}
+{"ev":"close","t":1797237911.7,"model":"ema_9_21","symbol":"AXISBANK","side":"B","qty":81,"entry":1465.05,"exit":1461.55,"net":"-337.29","why":"stop"}
+{"ev":"close","t":1797237911.7,"model":"ema_9_21_inv","symbol":"AXISBANK","side":"S","qty":84,"entry":1464.95,"exit":1461.65,"net":"221.80","why":"target"}
+{"ev":"close","t":1797237911.7,"model":"vwap_revert","symbol":"TCS","side":"B","qty":96,"entry":2615.85,"exit":2611.15,"net":"-551.87","why":"stop"}
+{"ev":"close","t":1797237911.7,"model":"vwap_revert_inv","symbol":"TCS","side":"S","qty":43,"entry":2615.75,"exit":2611.25,"net":"141.85","why":"target"}
+{"ev":"close","t":1797237911.7,"model":"vwap_revert@ai","symbol":"TCS","side":"B","qty":96,"entry":2615.85,"exit":2611.15,"net":"-551.87","why":"stop"}
+{"ev":"close","t":1797237911.7,"model":"volume_burst_inv","symbol":"TCS","side":"B","qty":50,"entry":2617.05,"exit":2611.15,"net":"-353.09","why":"stop"}
+{"ev":"open","t":1797237911.7,"model":"vwap_revert","symbol":"BAJFINANCE","side":"B","qty":137,"entry":1094.15,"stop":1090.51,"target":1101.62}
+{"ev":"open","t":1797237911.7,"model":"vwap_revert@ai","symbol":"BAJFINANCE","side":"B","qty":137,"entry":1094.15,"stop":1090.51,"target":1101.62}
+{"ev":"open","t":1797237911.7,"model":"squeeze_break_inv","symbol":"SUNPHARMA","side":"B","qty":74,"entry":1981.65,"stop":1975.33,"target":1984.73}
+{"ev":"close","t":1797237911.7,"model":"squeeze_break","symbol":"TITAN","side":"B","qty":19,"entry":4760.45,"exit":4750.25,"net":"-237.60","why":"stop"}
+{"ev":"close","t":1797237911.7,"model":"squeeze_break_inv","symbol":"TITAN","side":"S","qty":31,"entry":4760.35,"exit":4750.35,"net":"245.92","why":"target"}
+{"ev":"open","t":1797237911.7,"model":"vwap_revert","symbol":"NTPC","side":"B","qty":317,"entry":318.71,"stop":317.93,"target":320.53}
+{"ev":"open","t":1797237911.7,"model":"vwap_revert_inv","symbol":"NTPC","side":"S","qty":271,"entry":318.69,"stop":320.53,"target":317.93}
+{"ev":"open","t":1797237911.7,"model":"vwap_revert@ai","symbol":"NTPC","side":"B","qty":317,"entry":318.71,"stop":317.93,"target":320.53}
+{"ev":"close","t":1797237911.7,"model":"bollinger_fade_inv","symbol":"POWERGRID","side":"B","qty":3,"entry":267.61,"exit":265.89,"net":"-6.01","why":"stop"}
+{"ev":"close","t":1797237911.7,"model":"vwap_revert","symbol":"POWERGRID","side":"S","qty":3,"entry":267.84,"exit":265.91,"net":"4.94","why":"target"}
+{"ev":"close","t":1797237911.7,"model":"ai_agent","symbol":"POWERGRID","side":"S","qty":799,"entry":267.84,"exit":265.91,"net":"1454.51","why":"target"}
+{"ev":"close","t":1797237911.7,"model":"vwap_revert_inv","symbol":"POWERGRID","side":"B","qty":329,"entry":267.86,"exit":265.89,"net":"-690.99","why":"stop"}
+{"ev":"close","t":1797237911.7,"model":"vwap_revert@ai","symbol":"POWERGRID","side":"S","qty":3,"entry":267.84,"exit":265.91,"net":"4.94","why":"target"}
+{"ev":"close","t":1797237911.7,"model":"bollinger_fade","symbol":"POWERGRID","side":"B","qty":1,"entry":266.71,"exit":265.89,"net":"-1.11","why":"stop"}
+{"ev":"open","t":1797237911.7,"model":"vwap_revert","symbol":"ONGC","side":"B","qty":4,"entry":218.56,"stop":218.14,"target":219.4}
+{"ev":"open","t":1797237911.7,"model":"ai_agent","symbol":"ONGC","side":"B","qty":890,"entry":218.56,"stop":218.14,"target":219.4,"src":"vwap_revert","risk_x":0.75}
+{"ev":"open","t":1797237911.7,"model":"bollinger_fade","symbol":"ONGC","side":"B","qty":2,"entry":218.56,"stop":218.19,"target":219.29}
+{"ev":"open","t":1797237911.7,"model":"vwap_revert_inv","symbol":"ONGC","side":"S","qty":561,"entry":218.54,"stop":219.4,"target":218.14}
+{"ev":"open","t":1797237911.7,"model":"vwap_revert@ai","symbol":"ONGC","side":"B","qty":4,"entry":218.56,"stop":218.14,"target":219.4}
+{"ev":"open","t":1797237911.7,"model":"ema_9_21","symbol":"ADANIPORTS","side":"S","qty":215,"entry":1852.95,"stop":1855.13,"target":1848.74}
+{"ev":"open","t":1797237911.7,"model":"squeeze_break","symbol":"ADANIPORTS","side":"S","qty":49,"entry":1852.95,"stop":1855.62,"target":1847.77}
+{"ev":"open","t":1797237911.7,"model":"ema_9_21_inv","symbol":"ADANIPORTS","side":"B","qty":116,"entry":1853.05,"stop":1848.74,"target":1855.13}
+{"ev":"open","t":1797237911.7,"model":"ai_agent","symbol":"ADANIPORTS","side":"B","qty":10,"entry":1853.05,"stop":1848.74,"target":1855.13,"src":"ema_9_21_inv","risk_x":0.75}
+{"ev":"open","t":1797237911.7,"model":"squeeze_break_inv","symbol":"ADANIPORTS","side":"B","qty":79,"entry":1853.05,"stop":1847.77,"target":1855.62}
+{"ev":"close","t":1797237967.4,"model":"bollinger_fade_inv","symbol":"RELIANCE","side":"S","qty":194,"entry":1279.55,"exit":1278.15,"net":"171.82","why":"target"}
+{"ev":"open","t":1797237967.4,"model":"vwap_trend","symbol":"HDFCBANK","side":"S","qty":52,"entry":870.3,"stop":871.11,"target":868.83}
+{"ev":"close","t":1797237967.4,"model":"bollinger_fade_inv","symbol":"INFY","side":"S","qty":42,"entry":1183.45,"exit":1179.95,"net":"117.58","why":"target"}
+{"ev":"close","t":1797237967.4,"model":"opening_drive_fade","symbol":"TCS","side":"B","qty":25,"entry":2630.85,"exit":2610.65,"net":"-539.96","why":"stop"}
+{"ev":"close","t":1797237967.4,"model":"opening_drive_fade@ai","symbol":"TCS","side":"B","qty":25,"entry":2630.85,"exit":2610.65,"net":"-539.96","why":"stop"}
+{"ev":"close","t":1797237967.4,"model":"liq_sweep","symbol":"ITC","side":"B","qty":5,"entry":299.81,"exit":299.19,"net":"-4.68","why":"stop"}
+{"ev":"open","t":1797237967.4,"model":"bollinger_fade_inv","symbol":"BAJFINANCE","side":"S","qty":145,"entry":1093.55,"stop":1096.99,"target":1092.34}
+{"ev":"close","t":1797237967.4,"model":"vwap_revert","symbol":"TATASTEEL","side":"B","qty":3,"entry":160.98,"exit":160.49,"net":"-1.97","why":"stop"}
+{"ev":"close","t":1797237967.4,"model":"ai_agent","symbol":"TATASTEEL","side":"B","qty":396,"entry":160.98,"exit":160.49,"net":"-228.38","why":"stop"}
+{"ev":"close","t":1797237967.4,"model":"vwap_revert_inv","symbol":"TATASTEEL","side":"S","qty":432,"entry":160.96,"exit":160.51,"net":"157.97","why":"target"}
+{"ev":"close","t":1797237967.4,"model":"vwap_revert@ai","symbol":"TATASTEEL","side":"B","qty":3,"entry":160.98,"exit":160.49,"net":"-1.97","why":"stop"}
+{"ev":"open","t":1797237967.4,"model":"liq_run","symbol":"TATASTEEL","side":"S","qty":1,"entry":160.6,"stop":160.98,"target":159.87}
+{"ev":"open","t":1797237967.4,"model":"ema_9_21_inv","symbol":"TITAN","side":"B","qty":10,"entry":4750.35,"stop":4733.59,"target":4758.65}
+{"ev":"open","t":1797237967.4,"model":"ai_agent","symbol":"TITAN","side":"B","qty":13,"entry":4750.35,"stop":4733.59,"target":4758.65,"src":"ema_9_21_inv","risk_x":0.75}
+{"ev":"open","t":1797237967.4,"model":"bollinger_fade_inv","symbol":"TITAN","side":"S","qty":29,"entry":4750.25,"stop":4761.18,"target":4745.13}
+{"ev":"close","t":1797237967.4,"model":"liq_sweep","symbol":"ADANIPORTS","side":"B","qty":1,"entry":1857.25,"exit":1851.85,"net":"-7.37","why":"stop"}
+{"ev":"close","t":1797237967.4,"model":"liq_run","symbol":"COALINDIA","side":"S","qty":2,"entry":388.14,"exit":385.81,"net":"3.85","why":"target"}
+{"ev":"open","t":1797237967.4,"model":"vwap_revert","symbol":"COALINDIA","side":"B","qty":1,"entry":386.06,"stop":385.13,"target":388.2}
+{"ev":"open","t":1797237967.4,"model":"liq_run","symbol":"COALINDIA","side":"S","qty":2,"entry":386.04,"stop":387.25,"target":383.64}
+{"ev":"open","t":1797237967.4,"model":"vwap_revert_inv","symbol":"COALINDIA","side":"S","qty":180,"entry":386.04,"stop":388.2,"target":385.13}
+{"ev":"open","t":1797237967.4,"model":"vwap_revert@ai","symbol":"COALINDIA","side":"B","qty":1,"entry":386.06,"stop":385.13,"target":388.2}
+{"ev":"open","t":1797238049.5,"model":"vwap_trend_inv","symbol":"ICICIBANK","side":"B","qty":98,"entry":1670.65,"stop":1667.64,"target":1672.08}
+{"ev":"open","t":1797238049.5,"model":"volume_burst_inv","symbol":"MARUTI","side":"S","qty":9,"entry":13613.95,"stop":13646.0,"target":13598.0}
+{"ev":"open","t":1797238049.5,"model":"liq_sweep","symbol":"HCLTECH","side":"B","qty":2,"entry":1524.25,"stop":1520.94,"target":1530.72}
+{"ev":"open","t":1797238236.9,"model":"vwap_revert","symbol":"TATASTEEL","side":"B","qty":1,"entry":160.44,"stop":159.83,"target":161.64}
+{"ev":"open","t":1797238236.9,"model":"ai_agent","symbol":"TATASTEEL","side":"B","qty":19,"entry":160.44,"stop":159.83,"target":161.64,"src":"vwap_revert","risk_x":0.75}
+{"ev":"open","t":1797238236.9,"model":"vwap_revert_inv","symbol":"TATASTEEL","side":"S","qty":1,"entry":160.42,"stop":161.64,"target":159.83}
+{"ev":"open","t":1797238236.9,"model":"vwap_revert@ai","symbol":"TATASTEEL","side":"B","qty":1,"entry":160.44,"stop":159.83,"target":161.64}
+{"ev":"close","t":1797238277.5,"model":"ema_9_21_inv","symbol":"TITAN","side":"B","qty":10,"entry":4750.35,"exit":4762.05,"net":"88.30","why":"target"}
+{"ev":"close","t":1797238277.5,"model":"ai_agent","symbol":"TITAN","side":"B","qty":13,"entry":4750.35,"exit":4762.05,"net":"118.38","why":"target"}
+{"ev":"close","t":1797238277.5,"model":"bollinger_fade_inv","symbol":"TITAN","side":"S","qty":29,"entry":4750.25,"exit":4762.15,"net":"-405.75","why":"stop"}
+{"ev":"open","t":1797238277.5,"model":"bollinger_fade_inv","symbol":"POWERGRID","side":"S","qty":433,"entry":265.89,"stop":267.04,"target":265.36}
+{"ev":"close","t":1797238355.5,"model":"vwap_trend_inv","symbol":"ICICIBANK","side":"B","qty":98,"entry":1670.65,"exit":1672.45,"net":"106.51","why":"target"}
+{"ev":"open","t":1797238355.5,"model":"liq_sweep","symbol":"ITC","side":"B","qty":1,"entry":299.71,"stop":299.15,"target":300.8}
+{"ev":"close","t":1797238355.5,"model":"volume_burst_inv","symbol":"BAJFINANCE","side":"B","qty":118,"entry":1095.15,"exit":1097.15,"net":"178.32","why":"target"}
+{"ev":"close","t":1797238355.5,"model":"bollinger_fade_inv","symbol":"BAJFINANCE","side":"S","qty":145,"entry":1093.55,"exit":1097.25,"net":"-604.54","why":"stop"}
+{"ev":"close","t":1797238432.3,"model":"vwap_trend","symbol":"HDFCBANK","side":"S","qty":52,"entry":870.3,"exit":871.3,"net":"-79.84","why":"stop"}
+{"ev":"close","t":1797238432.3,"model":"volume_burst","symbol":"ULTRACEMCO","side":"S","qty":15,"entry":12172.95,"exit":12185.05,"net":"-258.04","why":"stop"}
+{"ev":"open","t":1797238469.7,"model":"volume_burst","symbol":"NIFTYBEES","side":"B","qty":622,"entry":294.89,"stop":294.73,"target":295.18}
+{"ev":"close","t":1797238469.7,"model":"rsi2","symbol":"HINDUNILVR","side":"S","qty":48,"entry":2171.85,"exit":2168.95,"net":"90.46","why":"target"}
+{"ev":"close","t":1797238469.7,"model":"rsi2_inv","symbol":"HINDUNILVR","side":"B","qty":48,"entry":2171.95,"exit":2168.85,"net":"-197.52","why":"stop"}
+{"ev":"open","t":1797238506.9,"model":"rsi2","symbol":"INFY","side":"S","qty":88,"entry":1183.95,"stop":1186.64,"target":1181.36}
+{"ev":"open","t":1797238506.9,"model":"rsi2_inv","symbol":"INFY","side":"B","qty":88,"entry":1184.05,"stop":1181.36,"target":1186.64}
+{"ev":"open","t":1797238506.9,"model":"bollinger_fade_inv","symbol":"INFY","side":"S","qty":96,"entry":1183.95,"stop":1189.13,"target":1181.59}
+{"ev":"close","t":1797238506.9,"model":"liq_run","symbol":"ITC","side":"S","qty":6,"entry":299.34,"exit":300.01,"net":"-5.92","why":"stop"}
+{"ev":"open","t":1797238506.9,"model":"bollinger_fade_inv","symbol":"TATASTEEL","side":"S","qty":441,"entry":160.42,"stop":160.83,"target":160.24}
+{"ev":"open","t":1797238506.9,"model":"vwap_trend","symbol":"ULTRACEMCO","side":"B","qty":3,"entry":12185.05,"stop":12175.14,"target":12204.71}
+{"ev":"open","t":1797238506.9,"model":"liq_run","symbol":"TECHM","side":"S","qty":1,"entry":957.7,"stop":959.79,"target":953.67}
+{"ev":"close","t":1797238550.9,"model":"volume_burst","symbol":"NIFTYBEES","side":"B","qty":622,"entry":294.89,"exit":294.65,"net":"-226.06","why":"stop"}
+{"ev":"close","t":1797238705.0,"model":"liq_sweep","symbol":"HCLTECH","side":"B","qty":2,"entry":1524.25,"exit":1519.85,"net":"-12.03","why":"stop"}
+{"ev":"close","t":1797238781.8,"model":"volume_burst_inv","symbol":"MARUTI","side":"S","qty":9,"entry":13613.95,"exit":13598.05,"net":"87.90","why":"target"}
+{"ev":"open","t":1797238820.1,"model":"ema_9_21_inv","symbol":"AXISBANK","side":"B","qty":33,"entry":1462.25,"stop":1457.94,"target":1464.33}
+{"ev":"open","t":1797238820.1,"model":"volume_burst","symbol":"ULTRACEMCO","side":"S","qty":15,"entry":12179.95,"stop":12186.0,"target":12168.0}
+{"ev":"close","t":1797238820.1,"model":"ema_9_21","symbol":"ADANIPORTS","side":"S","qty":215,"entry":1852.95,"exit":1855.55,"net":"-712.06","why":"stop"}
+{"ev":"close","t":1797238820.1,"model":"ema_9_21_inv","symbol":"ADANIPORTS","side":"B","qty":116,"entry":1853.05,"exit":1855.45,"net":"190.32","why":"target"}
+{"ev":"close","t":1797238820.1,"model":"ai_agent","symbol":"ADANIPORTS","side":"B","qty":10,"entry":1853.05,"exit":1855.45,"net":"5.61","why":"target"}
+{"ev":"close","t":1797238820.1,"model":"vwap_trend","symbol":"HINDALCO","side":"B","qty":2,"entry":923.5,"exit":920.75,"net":"-7.45","why":"stop"}
+{"ev":"close","t":1797238820.1,"model":"vwap_trend_inv","symbol":"HINDALCO","side":"S","qty":1,"entry":923.4,"exit":920.85,"net":"1.57","why":"target"}
+{"ev":"open","t":1797238860.8,"model":"vwap_trend_inv","symbol":"SUNPHARMA","side":"B","qty":83,"entry":1978.75,"stop":1974.97,"target":1980.56}
+{"ev":"close","t":1797238860.8,"model":"volume_burst","symbol":"ULTRACEMCO","side":"S","qty":15,"entry":12179.95,"exit":12186.05,"net":"-168.07","why":"stop"}
+{"ev":"close","t":1797238860.8,"model":"liq_run","symbol":"HINDALCO","side":"B","qty":105,"entry":925.5,"exit":919.95,"net":"-628.83","why":"stop"}
+{"ev":"open","t":1797238935.9,"model":"volume_burst","symbol":"JSWSTEEL","side":"S","qty":140,"entry":1300.05,"stop":1303.6,"target":1293.1}
+{"ev":"open","t":1797238935.9,"model":"volume_burst_inv","symbol":"JSWSTEEL","side":"B","qty":70,"entry":1300.15,"stop":1293.1,"target":1303.6}
+{"ev":"open","t":1797238935.9,"model":"volume_burst_inv","symbol":"COALINDIA","side":"B","qty":440,"entry":385.81,"stop":385.0,"target":386.2}
+{"ev":"close","t":1797238975.9,"model":"rsi2","symbol":"WIPRO","side":"S","qty":1123,"entry":197.24,"exit":196.69,"net":"527.38","why":"target"}
+{"ev":"close","t":1797238975.9,"model":"rsi2_inv","symbol":"WIPRO","side":"B","qty":1123,"entry":197.26,"exit":196.67,"net":"-752.70","why":"stop"}
+{"ev":"close","t":1797238975.9,"model":"liq_run","symbol":"TECHM","side":"S","qty":1,"entry":957.7,"exit":952.95,"net":"3.72","why":"target"}
+{"ev":"close","t":1797239013.5,"model":"vwap_trend_inv","symbol":"HDFCBANK","side":"B","qty":227,"entry":871.1,"exit":871.95,"net":"111.00","why":"target"}
+{"ev":"open","t":1797239013.5,"model":"vwap_trend_inv","symbol":"ICICIBANK","side":"S","qty":118,"entry":1672.15,"stop":1675.46,"target":1670.57}
+{"ev":"open","t":1797239013.5,"model":"liq_sweep","symbol":"AXISBANK","side":"B","qty":2,"entry":1462.85,"stop":1460.77,"target":1466.86}
+{"ev":"close","t":1797239013.5,"model":"vwap_trend","symbol":"ADANIPORTS","side":"S","qty":244,"entry":1853.75,"exit":1855.95,"net":"-708.97","why":"stop"}
+{"ev":"close","t":1797239013.5,"model":"vwap_trend_inv","symbol":"ADANIPORTS","side":"B","qty":74,"entry":1853.85,"exit":1855.85,"net":"87.54","why":"target"}
+{"ev":"close","t":1797239013.5,"model":"squeeze_break","symbol":"ADANIPORTS","side":"S","qty":49,"entry":1852.95,"exit":1855.95,"net":"-190.99","why":"stop"}
+{"ev":"close","t":1797239013.5,"model":"squeeze_break_inv","symbol":"ADANIPORTS","side":"B","qty":79,"entry":1853.05,"exit":1855.85,"net":"157.46","why":"target"}
+{"ev":"open","t":1797239013.5,"model":"volume_burst","symbol":"WIPRO","side":"S","qty":8,"entry":196.67,"stop":197.0,"target":196.04}
+{"ev":"open","t":1797239013.5,"model":"liq_run","symbol":"JSWSTEEL","side":"S","qty":76,"entry":1300.15,"stop":1303.07,"target":1294.46}
+{"ev":"close","t":1797239055.0,"model":"vwap_trend_inv","symbol":"SUNPHARMA","side":"B","qty":83,"entry":1978.75,"exit":1980.65,"net":"87.63","why":"target"}
+{"ev":"close","t":1797239165.9,"model":"rsi2","symbol":"ULTRACEMCO","side":"B","qty":14,"entry":12175.05,"exit":12211.95,"net":"444.24","why":"target"}
+{"ev":"close","t":1797239165.9,"model":"rsi2_inv","symbol":"ULTRACEMCO","side":"S","qty":14,"entry":12174.95,"exit":12212.05,"net":"-591.65","why":"stop"}
+{"ev":"close","t":1797239165.9,"model":"vwap_trend","symbol":"ULTRACEMCO","side":"B","qty":3,"entry":12185.05,"exit":12211.95,"net":"55.93","why":"target"}
+{"ev":"close","t":1797239272.9,"model":"bollinger_fade","symbol":"SBIN","side":"S","qty":206,"entry":1121.25,"exit":1122.45,"net":"-340.88","why":"stop"}
+{"ev":"close","t":1797239272.9,"model":"liq_run","symbol":"JSWSTEEL","side":"S","qty":76,"entry":1300.15,"exit":1303.35,"net":"-290.04","why":"stop"}
+{"ev":"close","t":1797239343.1,"model":"bollinger_fade_inv","symbol":"TATASTEEL","side":"S","qty":441,"entry":160.42,"exit":160.87,"net":"-235.34","why":"stop"}
+{"ev":"close","t":1797239343.1,"model":"volume_burst","symbol":"JSWSTEEL","side":"S","qty":140,"entry":1300.05,"exit":1304.25,"net":"-664.34","why":"stop"}
+{"ev":"close","t":1797239343.1,"model":"volume_burst_inv","symbol":"JSWSTEEL","side":"B","qty":70,"entry":1300.15,"exit":1304.15,"net":"235.87","why":"target"}
+{"ev":"close","t":1797239513.2,"model":"volume_burst_inv","symbol":"COALINDIA","side":"B","qty":440,"entry":385.81,"exit":386.19,"net":"95.18","why":"target"}
+{"ev":"close","t":1797239547.5,"model":"rsi2","symbol":"INFY","side":"S","qty":88,"entry":1183.95,"exit":1187.05,"net":"-321.55","why":"stop"}
+{"ev":"close","t":1797239547.5,"model":"rsi2_inv","symbol":"INFY","side":"B","qty":88,"entry":1184.05,"exit":1186.95,"net":"206.39","why":"target"}
+{"ev":"close","t":1797239742.1,"model":"vwap_revert","symbol":"BAJFINANCE","side":"B","qty":137,"entry":1094.15,"exit":1101.85,"net":"989.66","why":"target"}
+{"ev":"close","t":1797239742.1,"model":"vwap_revert@ai","symbol":"BAJFINANCE","side":"B","qty":137,"entry":1094.15,"exit":1101.85,"net":"989.66","why":"target"}
+{"ev":"close","t":1797239837.3,"model":"bollinger_fade_inv","symbol":"SBIN","side":"S","qty":85,"entry":1117.95,"exit":1123.95,"net":"-555.52","why":"stop"}
+{"ev":"close","t":1797240024.0,"model":"orb5","symbol":"NIFTYBEES","side":"S","qty":581,"entry":295.8,"exit":295.06,"net":"357.26","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb5_inv","symbol":"NIFTYBEES","side":"B","qty":175,"entry":295.82,"exit":295.04,"net":"-166.60","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb15_inv","symbol":"NIFTYBEES","side":"B","qty":133,"entry":295.42,"exit":295.04,"net":"-76.25","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb30","symbol":"NIFTYBEES","side":"S","qty":271,"entry":295.34,"exit":295.06,"net":"35.72","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb30_inv","symbol":"NIFTYBEES","side":"B","qty":125,"entry":295.36,"exit":295.04,"net":"-64.87","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb@ai","symbol":"NIFTYBEES","side":"B","qty":1,"entry":295.36,"exit":295.04,"net":"-0.64","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"squeeze_break","symbol":"NIFTYBEES","side":"S","qty":831,"entry":295.24,"exit":295.06,"net":"50.82","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"squeeze_break_inv","symbol":"NIFTYBEES","side":"B","qty":419,"entry":295.26,"exit":295.04,"net":"-147.82","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"squeeze_break@ai","symbol":"NIFTYBEES","side":"S","qty":831,"entry":295.24,"exit":295.06,"net":"50.82","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"liq_run","symbol":"NIFTYBEES","side":"S","qty":348,"entry":294.9,"exit":295.06,"net":"-103.88","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"vwap_revert","symbol":"NIFTYBEES","side":"B","qty":181,"entry":294.53,"exit":295.04,"net":"61.58","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"ai_agent","symbol":"NIFTYBEES","side":"B","qty":4,"entry":294.53,"exit":295.04,"net":"0.79","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"vwap_revert_inv","symbol":"NIFTYBEES","side":"S","qty":223,"entry":294.51,"exit":295.06,"net":"-157.73","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"vwap_revert@ai","symbol":"NIFTYBEES","side":"B","qty":181,"entry":294.53,"exit":295.04,"net":"61.58","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"bollinger_fade","symbol":"NIFTYBEES","side":"B","qty":1,"entry":294.65,"exit":295.04,"net":"0.07","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"bollinger_fade_inv","symbol":"NIFTYBEES","side":"S","qty":358,"entry":294.44,"exit":295.06,"net":"-271.14","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb5_inv","symbol":"BANKBEES","side":"B","qty":81,"entry":666.98,"exit":664.87,"net":"-201.81","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb15","symbol":"BANKBEES","side":"S","qty":11,"entry":666.15,"exit":664.97,"net":"5.22","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb30","symbol":"BANKBEES","side":"S","qty":235,"entry":666.15,"exit":664.97,"net":"210.03","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb15_inv","symbol":"BANKBEES","side":"B","qty":70,"entry":666.25,"exit":664.87,"net":"-124.90","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb30_inv","symbol":"BANKBEES","side":"B","qty":70,"entry":666.25,"exit":664.87,"net":"-124.90","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb@ai","symbol":"BANKBEES","side":"S","qty":235,"entry":666.15,"exit":664.97,"net":"210.03","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"liq_sweep","symbol":"RELIANCE","side":"S","qty":83,"entry":1283.65,"exit":1280.15,"net":"240.95","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb30","symbol":"RELIANCE","side":"S","qty":64,"entry":1278.85,"exit":1280.15,"net":"-124.00","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb30_inv","symbol":"RELIANCE","side":"B","qty":16,"entry":1278.95,"exit":1280.05,"net":"-1.46","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"ema_9_21","symbol":"RELIANCE","side":"S","qty":79,"entry":1280.95,"exit":1280.15,"net":"15.54","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"ema_9_21_inv","symbol":"RELIANCE","side":"B","qty":89,"entry":1281.05,"exit":1280.05,"net":"-141.19","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"liq_sweep","symbol":"HDFCBANK","side":"B","qty":241,"entry":871.3,"exit":871.55,"net":"-25.99","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"volume_burst","symbol":"HDFCBANK","side":"B","qty":362,"entry":870.65,"exit":871.55,"net":"202.19","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"volume_burst_inv","symbol":"HDFCBANK","side":"S","qty":197,"entry":870.55,"exit":871.65,"net":"-289.29","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb5_inv","symbol":"ICICIBANK","side":"B","qty":26,"entry":1673.35,"exit":1672.25,"net":"-55.82","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb30","symbol":"ICICIBANK","side":"S","qty":29,"entry":1671.95,"exit":1672.35,"net":"-40.59","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb15_inv","symbol":"ICICIBANK","side":"B","qty":23,"entry":1672.05,"exit":1672.25,"net":"-20.83","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb30_inv","symbol":"ICICIBANK","side":"B","qty":23,"entry":1672.05,"exit":1672.25,"net":"-20.83","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb@ai","symbol":"ICICIBANK","side":"S","qty":88,"entry":1671.95,"exit":1672.35,"net":"-99.15","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"liq_run@ai","symbol":"ICICIBANK","side":"S","qty":7,"entry":1669.25,"exit":1672.35,"net":"-34.11","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"ema_9_21_inv","symbol":"ICICIBANK","side":"S","qty":73,"entry":1670.75,"exit":1672.35,"net":"-171.83","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"ai_agent","symbol":"ICICIBANK","side":"S","qty":22,"entry":1670.75,"exit":1672.35,"net":"-60.02","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"vwap_trend_inv","symbol":"ICICIBANK","side":"S","qty":118,"entry":1672.15,"exit":1672.35,"net":"-105.33","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"volume_burst","symbol":"INFY","side":"S","qty":1,"entry":1185.45,"exit":1185.25,"net":"-1.07","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"volume_burst_inv","symbol":"INFY","side":"B","qty":57,"entry":1185.55,"exit":1185.15,"net":"-58.56","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"vwap_revert_inv","symbol":"INFY","side":"S","qty":46,"entry":1183.45,"exit":1185.25,"net":"-113.91","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"bollinger_fade_inv","symbol":"INFY","side":"S","qty":96,"entry":1183.95,"exit":1185.25,"net":"-176.90","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb5","symbol":"AXISBANK","side":"S","qty":54,"entry":1463.55,"exit":1460.55,"net":"122.19","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb5_inv","symbol":"AXISBANK","side":"B","qty":15,"entry":1463.65,"exit":1460.45,"net":"-67.56","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"vwap_revert","symbol":"AXISBANK","side":"B","qty":133,"entry":1460.05,"exit":1460.45,"net":"-27.46","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"ai_agent","symbol":"AXISBANK","side":"B","qty":107,"entry":1460.05,"exit":1460.45,"net":"-24.39","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"vwap_revert_inv","symbol":"AXISBANK","side":"S","qty":50,"entry":1459.95,"exit":1460.55,"net":"-67.69","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"vwap_revert@ai","symbol":"AXISBANK","side":"B","qty":133,"entry":1460.05,"exit":1460.45,"net":"-27.46","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"ema_9_21_inv","symbol":"AXISBANK","side":"B","qty":33,"entry":1462.25,"exit":1460.45,"net":"-88.29","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"liq_sweep","symbol":"AXISBANK","side":"B","qty":2,"entry":1462.85,"exit":1460.45,"net":"-7.92","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb5","symbol":"BHARTIARTL","side":"S","qty":38,"entry":1999.35,"exit":2004.05,"net":"-217.33","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb5_inv","symbol":"BHARTIARTL","side":"B","qty":10,"entry":1999.45,"exit":2003.95,"net":"26.10","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"opening_drive_fade","symbol":"BHARTIARTL","side":"B","qty":33,"entry":2009.45,"exit":2003.95,"net":"-216.74","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"opening_drive_fade_inv","symbol":"BHARTIARTL","side":"S","qty":34,"entry":2009.35,"exit":2004.05,"net":"144.20","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"opening_drive_fade@ai","symbol":"BHARTIARTL","side":"B","qty":33,"entry":2009.45,"exit":2003.95,"net":"-216.74","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb15","symbol":"LT","side":"S","qty":8,"entry":4163.25,"exit":4161.05,"net":"-6.02","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb5_inv","symbol":"LT","side":"B","qty":8,"entry":4163.35,"exit":4160.95,"net":"-42.81","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb15_inv","symbol":"LT","side":"B","qty":8,"entry":4163.35,"exit":4160.95,"net":"-42.81","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb30","symbol":"LT","side":"S","qty":30,"entry":4160.95,"exit":4161.05,"net":"-59.04","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb30_inv","symbol":"LT","side":"B","qty":7,"entry":4161.05,"exit":4160.95,"net":"-22.82","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb@ai","symbol":"LT","side":"S","qty":30,"entry":4160.95,"exit":4161.05,"net":"-59.04","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"liq_sweep","symbol":"LT","side":"B","qty":20,"entry":4163.75,"exit":4160.95,"net":"-97.30","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"liq_sweep","symbol":"TCS","side":"S","qty":37,"entry":2615.75,"exit":2619.65,"net":"-190.41","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"volume_burst@ai","symbol":"TCS","side":"S","qty":1,"entry":2615.75,"exit":2619.65,"net":"-6.69","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"liq_run","symbol":"TCS","side":"S","qty":64,"entry":2619.45,"exit":2619.65,"net":"-84.03","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"liq_run","symbol":"KOTAKBANK","side":"B","qty":4,"entry":519.7,"exit":520.2,"net":"-0.18","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb5","symbol":"ITC","side":"S","qty":191,"entry":302.24,"exit":299.46,"net":"498.77","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb5_inv","symbol":"ITC","side":"B","qty":75,"entry":302.26,"exit":299.44,"net":"-231.28","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"liq_run@ai","symbol":"ITC","side":"S","qty":3,"entry":301.09,"exit":299.46,"net":"3.93","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"bollinger_fade","symbol":"ITC","side":"B","qty":896,"entry":299.36,"exit":299.44,"net":"-35.21","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"liq_sweep","symbol":"ITC","side":"B","qty":1,"entry":299.71,"exit":299.44,"net":"-0.59","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"liq_run","symbol":"HINDUNILVR","side":"S","qty":52,"entry":2171.65,"exit":2171.75,"net":"-57.04","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"vwap_revert_inv","symbol":"BAJFINANCE","side":"S","qty":25,"entry":1095.75,"exit":1101.05,"net":"-154.01","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"opening_drive_fade","symbol":"MARUTI","side":"B","qty":2,"entry":13598.05,"exit":13576.95,"net":"-63.62","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"ai_agent","symbol":"MARUTI","side":"B","qty":2,"entry":13598.05,"exit":13576.95,"net":"-63.62","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"opening_drive_fade@ai","symbol":"MARUTI","side":"B","qty":2,"entry":13598.05,"exit":13576.95,"net":"-63.62","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"liq_run@ai","symbol":"MARUTI","side":"B","qty":6,"entry":13600.05,"exit":13576.95,"net":"-179.28","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"liq_run","symbol":"MARUTI","side":"B","qty":1,"entry":13605.05,"exit":13576.95,"net":"-42.54","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"squeeze_break_inv","symbol":"SUNPHARMA","side":"B","qty":74,"entry":1981.65,"exit":1980.25,"net":"-167.34","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"liq_run@ai","symbol":"TATASTEEL","side":"S","qty":2,"entry":161.92,"exit":160.8,"net":"1.89","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"liq_run","symbol":"TATASTEEL","side":"S","qty":1,"entry":160.6,"exit":160.8,"net":"-0.37","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"vwap_revert","symbol":"TATASTEEL","side":"B","qty":1,"entry":160.44,"exit":160.78,"net":"0.17","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"ai_agent","symbol":"TATASTEEL","side":"B","qty":19,"entry":160.44,"exit":160.78,"net":"3.22","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"vwap_revert_inv","symbol":"TATASTEEL","side":"S","qty":1,"entry":160.42,"exit":160.8,"net":"-0.55","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"vwap_revert@ai","symbol":"TATASTEEL","side":"B","qty":1,"entry":160.44,"exit":160.78,"net":"0.17","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"opening_drive_fade","symbol":"NTPC","side":"S","qty":195,"entry":320.14,"exit":318.71,"net":"244.95","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"opening_drive_fade_inv","symbol":"NTPC","side":"B","qty":1,"entry":320.16,"exit":318.69,"net":"-1.82","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"opening_drive_fade@ai","symbol":"NTPC","side":"S","qty":195,"entry":320.14,"exit":318.71,"net":"244.95","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"liq_run","symbol":"NTPC","side":"S","qty":3,"entry":319.69,"exit":318.71,"net":"1.91","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"vwap_revert","symbol":"NTPC","side":"B","qty":317,"entry":318.71,"exit":318.69,"net":"-53.95","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"vwap_revert_inv","symbol":"NTPC","side":"S","qty":271,"entry":318.69,"exit":318.71,"net":"-47.82","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"vwap_revert@ai","symbol":"NTPC","side":"B","qty":317,"entry":318.71,"exit":318.69,"net":"-53.95","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"bollinger_fade_inv","symbol":"POWERGRID","side":"S","qty":433,"entry":265.89,"exit":266.31,"net":"-234.47","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"vwap_revert","symbol":"ONGC","side":"B","qty":4,"entry":218.56,"exit":218.82,"net":"0.12","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"ai_agent","symbol":"ONGC","side":"B","qty":890,"entry":218.56,"exit":218.82,"net":"150.58","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"bollinger_fade","symbol":"ONGC","side":"B","qty":2,"entry":218.56,"exit":218.82,"net":"0.06","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"vwap_revert_inv","symbol":"ONGC","side":"S","qty":561,"entry":218.54,"exit":218.84,"net":"-223.58","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"vwap_revert@ai","symbol":"ONGC","side":"B","qty":4,"entry":218.56,"exit":218.82,"net":"0.12","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"squeeze_break","symbol":"ADANIENT","side":"S","qty":66,"entry":2480.95,"exit":2476.45,"net":"227.17","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"squeeze_break_inv","symbol":"ADANIENT","side":"B","qty":33,"entry":2481.05,"exit":2476.35,"net":"-195.87","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb15","symbol":"ADANIPORTS","side":"S","qty":46,"entry":1872.45,"exit":1855.65,"net":"730.53","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb5_inv","symbol":"ADANIPORTS","side":"B","qty":11,"entry":1872.55,"exit":1855.55,"net":"-206.05","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb15_inv","symbol":"ADANIPORTS","side":"B","qty":11,"entry":1872.55,"exit":1855.55,"net":"-206.05","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"liq_run@ai","symbol":"WIPRO","side":"S","qty":357,"entry":198.25,"exit":196.87,"net":"455.81","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"liq_run","symbol":"WIPRO","side":"S","qty":1,"entry":197.81,"exit":196.87,"net":"0.73","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"vwap_revert_inv","symbol":"WIPRO","side":"S","qty":4,"entry":196.64,"exit":196.87,"net":"-1.77","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"volume_burst","symbol":"WIPRO","side":"S","qty":8,"entry":196.67,"exit":196.87,"net":"-3.26","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"liq_run@ai","symbol":"HCLTECH","side":"S","qty":58,"entry":1532.75,"exit":1523.55,"net":"490.33","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb15","symbol":"TECHM","side":"B","qty":1,"entry":960.05,"exit":954.95,"net":"-6.13","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb5_inv","symbol":"TECHM","side":"S","qty":23,"entry":959.95,"exit":955.05,"net":"93.09","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb15_inv","symbol":"TECHM","side":"S","qty":23,"entry":959.95,"exit":955.05,"net":"93.09","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb5_inv","symbol":"HINDALCO","side":"S","qty":30,"entry":918.85,"exit":921.15,"net":"-90.59","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"liq_run@ai","symbol":"HINDALCO","side":"B","qty":75,"entry":924.45,"exit":921.05,"net":"-291.31","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb30","symbol":"COALINDIA","side":"S","qty":21,"entry":386.29,"exit":386.11,"net":"-4.83","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"orb30_inv","symbol":"COALINDIA","side":"B","qty":60,"entry":386.31,"exit":386.09,"net":"-33.23","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"ai_agent","symbol":"COALINDIA","side":"B","qty":2,"entry":386.31,"exit":386.09,"net":"-1.25","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"vwap_revert","symbol":"COALINDIA","side":"B","qty":1,"entry":386.06,"exit":386.09,"net":"-0.39","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"liq_run","symbol":"COALINDIA","side":"S","qty":2,"entry":386.04,"exit":386.11,"net":"-0.95","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"vwap_revert_inv","symbol":"COALINDIA","side":"S","qty":180,"entry":386.04,"exit":386.11,"net":"-49.03","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"vwap_revert@ai","symbol":"COALINDIA","side":"B","qty":1,"entry":386.06,"exit":386.09,"net":"-0.39","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"opening_drive_fade","symbol":"BEL","side":"S","qty":80,"entry":423.09,"exit":424.56,"net":"-141.40","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"opening_drive_fade@ai","symbol":"BEL","side":"S","qty":80,"entry":423.09,"exit":424.56,"net":"-141.40","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"rsi2","symbol":"TRENT","side":"S","qty":1,"entry":3164.55,"exit":3165.25,"net":"-4.07","why":"flat 14:50"}
+{"ev":"close","t":1797240024.0,"model":"rsi2_inv","symbol":"TRENT","side":"B","qty":1,"entry":3164.65,"exit":3165.15,"net":"-2.87","why":"flat 14:50"}
