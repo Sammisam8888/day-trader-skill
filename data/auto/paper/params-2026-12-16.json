@@ -1,5 +1,5 @@
 {
- "day_read": "This is a risk-off down day: Nifty is -0.73% and Bank Nifty -1.27%, breadth is 16/34, IT and PSU banks are weak, and both indices sit in the lower quarter of the range. The afternoon tape is very thin (0.1-0.33x volume) and drifting sideways near the lows. That favours a few short-side fades and squeeze breaks over churn, with about an hour left.",
+ "day_read": "A clean risk-off trend-down day: Nifty is -0.9% and BankNifty -1.6%, both sitting at about 5-8% of the day's range, with 12/38 breadth, IT and PSU banks leading the fall, and VIX up. With 28 minutes to the 14:50 flat, volume is picking up on a small bounce off the lows. Short-only fades of bounces still fit, but there is little time left, so only the few best setups are worth paying charges for.",
  "models": {
   "vwap_revert": {
    "band_sd": 2.5,
@@ -15,7 +15,7 @@
    "enabled": 1,
    "invert": 0,
    "side": 2,
-   "why": "This is still the best @ai copy at +3116, against -187 for the default and -1954 for the inverse. Wide short-only fades fit the down drift; no change."
+   "why": "Best @ai copy at +5120. Short-only wide fades sell late bounces in a down tape; no change."
   },
   "orb": {
    "minutes": 30,
@@ -51,10 +51,10 @@
    "high": 95.0,
    "stop_atr": 1.5,
    "target_atr": 1.5,
-   "enabled": 1,
+   "enabled": 0,
    "invert": 0,
    "side": 2,
-   "why": "The @ai copy has slipped to -968 over 21 trades as small wins get eaten by charges in a dead tape. Raising the threshold to 95 cuts the remaining trades to only the sharpest bounces to sell with the d"
+   "why": "-708 net over 26 trades even with 19 wins, so charges eat the small wins. With under 30 minutes left, more scalps add cost without edge."
   },
   "volume_burst": {
    "vol_x": 4.0,
@@ -72,7 +72,7 @@
    "enabled": 1,
    "invert": 0,
    "side": 2,
-   "why": "The default is 4/4 and @ai is positive. Short-only breaks of a squeeze at the lows fit a weak close; no change."
+   "why": "Default is 5/5 and @ai is positive. A short break from a tight base near the lows fits a weak close; no change."
   },
   "liq_sweep": {
    "lookback": 60,
@@ -110,5 +110,5 @@
    "why": "Today's one first-candle setup is already used and lost 0/4, so turn it off to rule out any late action."
   }
  },
- "at": "2026-12-16T13:52:23+05:30"
+ "at": "2026-12-16T14:22:04+05:30"
 }
