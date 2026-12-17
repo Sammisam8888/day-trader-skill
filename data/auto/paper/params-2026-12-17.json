@@ -1,0 +1,94 @@
+{
+ "day_read": "This is a choppy, range-bound day with only 28 minutes left. Nifty is flat (-0.19% from open, 0.8% range), volume is thin (vol_x 0.79 Nifty, 0.37 BankNifty), VIX is falling, and breakouts keep reversing: orb5/15/30_inv have won 45 of 47 trades while every plain orb lost. Breadth is weak and news is negative, but there is no follow-through, so I am keeping the bench small and avoiding new charges.",
+ "models": {
+  "vwap_trend": {
+   "confirm": 5,
+   "stop_atr": 3.5,
+   "side": 2,
+   "target_atr": 5.0,
+   "enabled": 0,
+   "why": "0/5 for @ai and 0/3 on the bench. Its inverted twin wins often but still nets a loss after charges, so VWAP crosses are pure chop today. Off."
+  },
+  "volume_burst": {
+   "vol_x": 3.5,
+   "body_atr": 1.8,
+   "invert": 1,
+   "target_x": 1.5,
+   "enabled": 0,
+   "why": "@ai inverted is 8/12 but -728. The plain bench is -272 and the inverted bench is -63, so there is no edge after charges in either direction on dead volume."
+  },
+  "orb": {
+   "minutes": 15,
+   "side": 0,
+   "target_x": 1.5,
+   "max_width_pct": 1.2,
+   "enabled": 1,
+   "invert": 1,
+   "stop_frac": 0.5,
+   "why": "Fading range breaks is still the only consistent edge today (inverted bench 45/47 wins, positive net). The close target suits a thin late tape. Unchanged."
+  },
+  "ema_cross": {
+   "fast": 9,
+   "slow": 21,
+   "side": 2,
+   "enabled": 0,
+   "why": "Crossover models chop in a mid-range, low-volume tape where VWAP-cross models are 0-for-8. Off."
+  },
+  "vwap_revert": {
+   "band_sd": 2.0,
+   "side": 0,
+   "stop_sd": 1.0,
+   "invert": 1,
+   "enabled": 0,
+   "why": "Neither direction pays after charges at 36-40 trades. Stays off."
+  },
+  "liq_sweep": {
+   "touches": 3,
+   "sweep_pct": 0.12,
+   "reclaim_bars": 2,
+   "side": 2,
+   "enabled": 0,
+   "why": "Bench is 1/4 for -1727 and @ai 0/1. Sweeps aren't paying even in a range, so save charges."
+  },
+  "liq_run": {
+   "side": 2,
+   "enabled": 0,
+   "why": "@ai is 0/2 for -2326 and the bench is flat. Stop-runs aren't following through in this low-volume, two-way tape."
+  },
+  "opening_drive_fade": {
+   "move_pct": 0.6,
+   "retrace": 0.4,
+   "invert": 1,
+   "enabled": 0,
+   "why": "Both the plain and inverted versions are losing, and the opening-drive window has passed. Off to save charges."
+  },
+  "bollinger_fade": {
+   "sd": 2.5,
+   "side": 2,
+   "enabled": 0,
+   "why": "Fading stretches is the day's losing trade (vwap_revert 1/19), and inverted revert already covers riding extensions. Off to save charges."
+  },
+  "rsi2": {
+   "side": 2,
+   "high": 93.0,
+   "enabled": 0,
+   "why": "Both rsi2 and rsi2_inv lose on the bench. There is no edge, and too little time is left for it to show. Stays off."
+  },
+  "squeeze_break": {
+   "side": 2,
+   "enabled": 0,
+   "why": "The plain version's +1884 comes from only 7 trades. A late squeeze on dead volume rarely follows through before the 14:50 flatten, so it stays off."
+  },
+  "fcr": {
+   "side": 2,
+   "target_r": 2.5,
+   "enabled": 1,
+   "retest_bars": 30,
+   "min_gap_pct": 0.02,
+   "max_width_pct": 2.5,
+   "invert": 0,
+   "why": "Best @ai model today (+2304, ahead of fcr and fcr_inv). Shorts-only fits weak breadth and negative news. Unchanged."
+  }
+ },
+ "at": "2026-12-17T14:22:01+05:30"
+}
