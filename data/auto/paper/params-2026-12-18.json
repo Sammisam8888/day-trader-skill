@@ -1,0 +1,86 @@
+{
+ "day_read": "This is a low-volatility up-drift day: Nifty is +0.4% and BankNifty +0.5%, both sitting in the top 10% of the day's range. Breadth is 35/15, VIX is down 4% and PSU banks are leading, but the midday tape is thin (vol_x about 0.3) with only 28 minutes left before the 14:50 flat, so new trades get little room to run.",
+ "models": {
+  "vwap_trend": {
+   "confirm": 3,
+   "target_atr": 6.0,
+   "side": 1,
+   "stop_atr": 3.0,
+   "enabled": 1,
+   "why": "@ai (+1617) is now ahead of the default (+716) with the up-drift intact. Leave it unchanged, long only."
+  },
+  "rsi2": {
+   "low": 5.0,
+   "high": 95.0,
+   "target_atr": 1.2,
+   "side": 1,
+   "enabled": 0,
+   "why": "Every version is negative today except the inverted options copy (@ai -1718 over 14 trades). Charges outweigh the edge, so switch off."
+  },
+  "vwap_revert": {
+   "band_sd": 2.5,
+   "stop_sd": 1.5,
+   "side": 1,
+   "enabled": 0,
+   "why": "Fading VWAP keeps losing in a grinding drift (default -3650, @ai 1 win in 9). Stay off."
+  },
+  "volume_burst": {
+   "vol_x": 3.5,
+   "enabled": 0,
+   "side": 1,
+   "why": "The plain, inverted and @ai copies are all negative, and real volume bursts are rare in the low-volume midday tape. Switch off."
+  },
+  "liq_sweep": {
+   "touches": 3,
+   "reclaim_bars": 4,
+   "target_r": 1.5,
+   "enabled": 0,
+   "why": "Sweeps are not reversing today (@ai -3626). Stay off."
+  },
+  "orb": {
+   "max_width_pct": 1.2,
+   "target_x": 2.0,
+   "invert": 0,
+   "minutes": 30,
+   "side": 1,
+   "enabled": 0,
+   "why": "The opening-range window is long gone and breakouts have reversed all day (@ai -2720). Switch off to avoid late low-quality signals."
+  },
+  "squeeze_break": {
+   "invert": 0,
+   "target_atr": 3.0,
+   "side": 1,
+   "squeeze": 1.3,
+   "enabled": 0,
+   "why": "Both the plain and inverted copies are negative, and there is no volume (vol_x 0.29) to power a breakout. Switch off."
+  },
+  "ema_cross": {
+   "enabled": 1,
+   "side": 1,
+   "stop_atr": 1.5,
+   "target_atr": 2.0,
+   "why": "Keep it long only with the up-drift, but a 3 ATR target is unlikely to fill before the 14:50 flat in this thin tape. A closer target lets late entries bank gains instead of getting closed out at the b"
+  },
+  "liq_run": {
+   "enabled": 0,
+   "why": "Stop-runs are not holding today; breaks reverse"
+  },
+  "bollinger_fade": {
+   "sd": 2.2,
+   "stop_sd": 1.2,
+   "side": 1,
+   "invert": 1,
+   "enabled": 0,
+   "why": "The inverted long-only @ai copy is -2274 and the default inverted copy is also negative. Buying band breaks at the day's high in a thin tape this late risks paying charges on reversals, so switch off."
+  },
+  "opening_drive_fade": {
+   "enabled": 0,
+   "why": "No real opening drive, the move window is long past, and both copies are negative; avoid charges"
+  },
+  "fcr": {
+   "enabled": 1,
+   "why": "Its one setup a day is already used (+312). Leave it unchanged."
+  }
+ },
+ "at": "2026-12-18T14:22:01+05:30"
+}
