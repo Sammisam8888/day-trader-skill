@@ -1,0 +1,79 @@
+{
+ "day_read": "This is a persistent down-trend day. Nifty is -0.83% and BankNifty -1.53%, both pinned at the day's lows, with breadth at 9/41 and PSU banks down 3.8%. Volume is now spiking (3.7x and 9x) into a late flush, so with about 28 minutes left only the short-side fades that are working should stay on.",
+ "models": {
+  "opening_drive_fade": {
+   "move_pct": 0.5,
+   "retrace": 0.4,
+   "invert": 1,
+   "side": 2,
+   "enabled": 0,
+   "why": "The opening-drive window is long past and the @ai copy is -528. Any late trigger would mostly add charges."
+  },
+  "orb": {
+   "minutes": 30,
+   "max_width_pct": 1.0,
+   "invert": 1,
+   "enabled": 0,
+   "why": "Straight and inverted ORB are both net negative today. Price is already below the 30-minute range, so an inverted downside break would buy against a clear downtrend."
+  },
+  "rsi2": {
+   "invert": 1,
+   "enabled": 0,
+   "why": "Straight and inverted are both net negative on 14 trades each, and the @ai copy is -1083. The signal has no edge today and is only paying charges."
+  },
+  "vwap_revert": {
+   "band_sd": 2.2,
+   "stop_sd": 1.0,
+   "side": 2,
+   "why": "@ai is +1137. Keep fading only upward pokes toward VWAP; at the lows there is no reason to buy the flush."
+  },
+  "vwap_trend": {
+   "confirm": 4,
+   "side": 2,
+   "enabled": 0,
+   "why": "Price is already far below VWAP, so a fresh confirmed cross is unlikely before 14:50. Lock in +2128."
+  },
+  "volume_burst": {
+   "vol_x": 4.5,
+   "body_atr": 2.0,
+   "enabled": 0,
+   "invert": 1,
+   "side": 0,
+   "why": "Volume is spiking at the lows. Bursts here are capitulation that could go either way, and the straight, inverted and @ai copies all lose, so stay off."
+  },
+  "liq_sweep": {
+   "touches": 3,
+   "sweep_pct": 0.1,
+   "reclaim_bars": 3,
+   "side": 2,
+   "enabled": 0,
+   "why": "Bench -1611 and @ai -520. With price at the lows there are few high-side pools to sweep, so late signals would mostly add charges."
+  },
+  "ema_cross": {
+   "fast": 9,
+   "slow": 21,
+   "side": 2,
+   "enabled": 0,
+   "why": "The @ai copy is 0 for 3 and straight is -1558. Midday crossovers in thin tape are whipsawing, so stop paying for them."
+  },
+  "squeeze_break": {
+   "side": 2,
+   "enabled": 0,
+   "why": "Every breakout-style model is failing today. Midday squeezes in near-zero volume tend to fake out, even downside ones at the lows."
+  },
+  "bollinger_fade": {
+   "sd": 2.5,
+   "side": 2,
+   "why": "This is the best @ai copy (+3199). Keep the wide band and short-only, so late upper-band bounces get sold in line with the trend."
+  },
+  "liq_run": {
+   "enabled": 0,
+   "why": "Stop-runs are not holding in near-zero volume; breaks reverse instead of extending."
+  },
+  "fcr": {
+   "enabled": 0,
+   "why": "This is a one-setup-a-day recipe that is already 0 for 2 (-1338). Nothing to gain from the rest of the day."
+  }
+ },
+ "at": "2026-12-21T14:22:10+05:30"
+}

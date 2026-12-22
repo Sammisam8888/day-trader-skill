@@ -50,15 +50,16 @@
   "rule": "Before moving a stop to 'lock profit', compute (entry - stop) x qty for shorts, or (stop - entry) x qty for longs, from THIS order's entry. If the locked gross is below the trade's charges plus Rs 20, leave the stop at structure. Never move a short's stop above entry, or a long's stop below entry, while calling it a lock.",
   "scope": "exit",
   "created": "2026-11-13",
-  "updated": "2026-11-25",
-  "support": 3,
+  "updated": "2026-12-21",
+  "support": 4,
   "against": 1,
   "status": "active",
   "evidence": [
    "2026-11-13: HDFCBANK S 11:46 locked about Rs 17 against Rs 22 of charges. LT S 13:37 locked about Rs 11 against Rs 21 of charges. INFY S 14:03 had its stop moved to 1138.60, above the 1137.10 entry, while the note claimed it locked Rs 52.",
    "2026-11-17 (contradict): LT 11:16: the stop raised to 4193 locked only about Rs 35 gross, below charges plus Rs 20 (52.61). Strictly following L004 would have left it at 4177.80 and lost about Rs 210 instead of Rs 2.79. The rule should say: trail to the nearest valid structure above entry, and do not call it a lock if it is",
    "2026-11-18 (reinforce): Two 'profit lock' exits at 12:48 broke L004. BHARTIARTL 12:32 was a short locked at 2128.10, above its 2126.70 entry, and lost Rs 61. NIFTYBEES 09:46 locked Rs 19.90 gross against Rs 32 of charges. Neither lock covered charges + Rs 20.",
-   "2026-11-25 (reinforce): LT 11:17: both automatic lock levels, 4174.60 and 4176.60, were above entry by more than charges plus Rs 20, and the trade netted Rs 66.41."
+   "2026-11-25 (reinforce): LT 11:17: both automatic lock levels, 4174.60 and 4176.60, were above entry by more than charges plus Rs 20, and the trade netted Rs 66.41.",
+   "2026-12-21 (reinforce): RELIANCE 09:45: the 10:14 trail to 1234.10 locked Rs 64 gross, above charges+20 (Rs 45.8), so the lock was valid and kept the trade green."
   ]
  },
  "L005": {
@@ -159,17 +160,17 @@
   "rule": "When a breakout trade's valid_minutes has expired and open profit is below 0.5R, exit at market. If open profit is between 0.5R and 1R at expiry, move the stop to entry plus charges/qty (minus for shorts).",
   "scope": "exit",
   "created": "2026-11-17",
-  "updated": "2026-12-18",
-  "support": 6,
+  "updated": "2026-12-21",
+  "support": 7,
   "against": 1,
   "status": "active",
   "evidence": [
-   "2026-11-18 (reinforce): NIFTYBEES 09:46 had valid_minutes 30 and was below 0.5R at expiry, so L012 called for a market exit around 10:16. Instead it was held to 12:48, took Rs -219 heat and finished at -12 net.",
    "2026-11-19 (contradict): NIFTYBEES 12:01: at expiry (12:31) open profit was about Rs 20, or 0.28R. L012 says exit at market there, which would have netted about Rs -2 after Rs 21.88 charges. Holding, because bars had closed above the breakout with rising lows, produced the Rs 10.46 net.",
    "2026-11-26 (reinforce): HDFCBANK expired at 10:17 with about 0.85R open; the stop moved above entry plus charges (858.05) and the trade went on to a Rs 683 peak.",
    "2026-11-30 (reinforce): RELIANCE 10:31: expiry at 11:01 came with best open profit 0, so L012 required a market exit. I held 40 more minutes and still exited red at 11:40.",
    "2026-12-14 (reinforce): SBIN 10:37 passed valid_minutes at 11:07 with open profit between 0.5R and 1R. The stop was already beyond entry plus charges/qty, and the trade exited green at 11:15.",
-   "2026-12-18 (reinforce): NIFTYBEES 11:03 (valid 30 min) was below 0.5R at 11:33 expiry (peak 0.45R) and was not exited. It then fell to the stop at 11:55 for Rs -68.63 net."
+   "2026-12-18 (reinforce): NIFTYBEES 11:03 (valid 30 min) was below 0.5R at 11:33 expiry (peak 0.45R) and was not exited. It then fell to the stop at 11:55 for Rs -68.63 net.",
+   "2026-12-21 (reinforce): LT 11:57 expired at 12:27 below 0.5R and was held to 13:05, turning a 0.46R peak into net Rs -42. RELIANCE 09:45 was at about 0.5-0.8R near its 10:25 expiry, and the entry-plus-charges stop at least kept it net positive."
   ]
  },
  "L013": {
@@ -363,7 +364,7 @@
   "updated": "2026-11-25",
   "support": 1,
   "against": 0,
-  "status": "active",
+  "status": "retired",
   "evidence": [
    "2026-11-25: ICICIBANK 09:53: at 11:55, 92 minutes past expiry, it was about Rs 44 up against Rs 24.62 charges. The stop went to 1643.40, below the 1644.5 entry, and the 12:00 exit netted Rs -26.82, about Rs 46 worse than exiting at 11:55."
   ]
@@ -413,7 +414,7 @@
   "updated": "2026-11-26",
   "support": 1,
   "against": 0,
-  "status": "active",
+  "status": "retired",
   "evidence": [
    "2026-11-26: HDFCBANK 09:32 peaked at Rs 683 (about 3.4R) and gave back Rs 200; RELIANCE 10:37 peaked at Rs 554 just under the prior-day high 1394.20 and gave back Rs 199. A 70% lock would have kept roughly Rs 30-90 more on each."
   ]
@@ -422,13 +423,14 @@
   "rule": "When open profit reaches 0.6R of planned risk, move the stop to entry + (charges + Rs 20)/qty for longs (entry - that amount for shorts) in that decision. Do not wait for 1R.",
   "scope": "stop",
   "created": "2026-11-27",
-  "updated": "2026-12-14",
-  "support": 2,
+  "updated": "2026-12-21",
+  "support": 3,
   "against": 0,
   "status": "active",
   "evidence": [
    "2026-11-27: RELIANCE 10:32 (peak 0.63R, finished -140) and ICICIBANK 13:15 (peak 0.87R, finished -1) would each have netted about +20. BHARTIARTL 10:34 (0.70R) would still have closed green.",
-   "2026-12-14 (reinforce): SBIN 11:05 moved the stop to entry minus (charges + 20)/qty at about 0.7R, and the trade later reversed into that stop for Rs 37 net instead of a scratch or a loss."
+   "2026-12-14 (reinforce): SBIN 11:05 moved the stop to entry minus (charges + 20)/qty at about 0.7R, and the trade later reversed into that stop for Rs 37 net instead of a scratch or a loss.",
+   "2026-12-21 (reinforce): RELIANCE 09:45: the move to roughly entry minus (charges+20)/qty after 0.6R stopped a winner that had taken 0.73R of heat from turning into a loss."
   ]
  },
  "L033": {
@@ -438,7 +440,7 @@
   "updated": "2026-11-27",
   "support": 1,
   "against": 0,
-  "status": "active",
+  "status": "retired",
   "evidence": [
    "2026-11-27: BHARTIARTL 13:21 filled 0.93% below VWAP after a 43-point move and lost Rs 174 with a best of only +36. ICICIBANK 13:15 (0.65%) and BHARTIARTL 10:34 (0.65%) were inside this limit and both went green by 0.7R or more."
   ]
@@ -588,12 +590,13 @@
   "rule": "When an open trade's peak open profit reaches 0.6R of its plan risk field and the next 5-minute bar fails to make a new extreme in the trade direction, move the stop in that decision to lock at least 60% of peak gross open profit. Use the latest 5-minute higher low (lower high for shorts) instead if it is tighter.",
   "scope": "exit",
   "created": "2026-12-14",
-  "updated": "2026-12-14",
-  "support": 1,
+  "updated": "2026-12-21",
+  "support": 2,
   "against": 0,
   "status": "active",
   "evidence": [
-   "2026-12-14: INFY 09:30 (peak 166, kept 73.6), SBIN 10:37 (peak 147, kept 63) and AXISBANK 11:59 (peak 122, kept 78.3) all stalled at 0.6-0.8R and gave back 43-93. A 60% lock would have kept about 100 / 88 / 73 gross."
+   "2026-12-14: INFY 09:30 (peak 166, kept 73.6), SBIN 10:37 (peak 147, kept 63) and AXISBANK 11:59 (peak 122, kept 78.3) all stalled at 0.6-0.8R and gave back 43-93. A 60% lock would have kept about 100 / 88 / 73 gross.",
+   "2026-12-21 (reinforce): RELIANCE 09:45 peaked at Rs 131 (0.79R). Locking 60% of the peak (about Rs 79 gross) instead of a stop near entry plus charges would have netted about Rs 53 rather than Rs 19."
   ]
  },
  "L046": {
@@ -727,6 +730,42 @@
   "status": "active",
   "evidence": [
    "2026-12-18: NIFTYBEES 11:03 peaked at +Rs 50 (0.45R), just under L022's 0.5R threshold, then lost the 293.60 break level on its way to the stop. Exiting on the close back below 293.60 would have cost roughly the charges instead of Rs 68.63 net."
+  ]
+ },
+ "L057": {
+  "rule": "After 14:00, take a day_break or orb entry only if valid_minutes is at least 20, the target is capped at 1.5R, and the stock has made a same-direction 5-minute-close move at least that large within the last 60 minutes. Otherwise skip.",
+  "scope": "timing",
+  "created": "2026-12-21",
+  "updated": "2026-12-21",
+  "support": 1,
+  "against": 0,
+  "status": "active",
+  "evidence": [
+   "2026-12-21: BANKBEES 14:30 had a 2R target with 10 valid minutes on a slow ETF. It peaked at Rs 23, never covered Rs 25.66 charges, and netted Rs -46."
+  ]
+ },
+ "L058": {
+  "rule": "When a day_break trade has shown no open profit above its charges 15 minutes after fill, exit at market in that decision. This extends L038 to day_break setups.",
+  "scope": "exit",
+  "created": "2026-12-21",
+  "updated": "2026-12-21",
+  "support": 1,
+  "against": 0,
+  "status": "active",
+  "evidence": [
+   "2026-12-21: BANKBEES 14:30 never exceeded charges and was flattened later at net Rs -46. LT 11:57 peaked at only Rs 57 against Rs 24 charges, then stalled and reversed to Rs -82."
+  ]
+ },
+ "L059": {
+  "rule": "At the start of every management decision, first compare the current time with entry_time + valid_minutes. If expiry has passed, apply L012/L027 before any other reasoning, and record the minutes past expiry in the decision.",
+  "scope": "exit",
+  "created": "2026-12-21",
+  "updated": "2026-12-21",
+  "support": 1,
+  "against": 0,
+  "status": "active",
+  "evidence": [
+   "2026-12-21: LT 11:57 ran 38 minutes past its 30-minute validity with no expiry action. The 0.46R peak became net Rs -42."
   ]
  }
 }
