@@ -34,17 +34,17 @@
   "rule": "When a trade is pressing but has not yet closed a 5-minute bar beyond the day low (short) or day high (long), keep the stop above the last 15-minute swing high or VWAP (below for longs). Only trail onto 5-minute lower highs or higher lows after a 5-minute bar has closed through that level.",
   "scope": "stop",
   "created": "2026-11-13",
-  "updated": "2026-12-18",
-  "support": 7,
+  "updated": "2026-12-23",
+  "support": 8,
   "against": 1,
   "status": "active",
   "evidence": [
-   "2026-11-17 (reinforce): AXISBANK 09:51: trailing only after 5-minute closes through the day high, then onto the 15-minute higher low 1360.10, protected a winner that netted Rs 167. ICICIBANK 11:12: the L003 trail to 1601.90 after the 11:15/11:20 closes above the day high cut the loss from about -205 to -77.50 gross.",
    "2026-11-19 (reinforce): NIFTYBEES 12:01: the stop stayed under the 11:30-11:45 base and survived a dip to Rs -28. It was only trailed to 289.12 at 12:40, after the 12:30 and 12:35 bars had closed above the 289.35 breakout. The trade then exited green.",
    "2026-11-23 (contradict): BHARTIARTL 11:04 used L003 to widen the initial stop from 2139.7 to the 15m high of 2141.7 without cutting quantity. Price ran through both levels, adding about Rs 38 of loss. L003 is meant for managing a pressing trade, not for widening the initial stop.",
    "2026-11-27 (reinforce): RELIANCE 10:32: the 11:00 move to 1386.80 sat just above the 15m lower high and cut the loss from about -218 to -115 gross. BHARTIARTL 10:34 trailed only after three 5m closes below the OR low and banked +45.",
    "2026-12-14 (reinforce): AXISBANK 12:05 trailed to the 5-minute lower high only after the 12:00 bar closed below the day low. SBIN 10:45 tightened only after two 5-minute closes below 1121.00. Both trades kept structural protection until confirmation and finished green.",
-   "2026-12-18 (reinforce): NIFTYBEES 11:03: trailing to 293.25 only after the 11:00 bar closed beyond the day high limited the stopped-out loss to Rs 43 gross, against Rs 110 at the original stop."
+   "2026-12-18 (reinforce): NIFTYBEES 11:03: trailing to 293.25 only after the 11:00 bar closed beyond the day high limited the stopped-out loss to Rs 43 gross, against Rs 110 at the original stop.",
+   "2026-12-23 (reinforce): RELIANCE 10:15 short: the stop above VWAP and the 15-minute swing high (1231.10, later 1229.70) was never threatened (worst heat Rs -19), and the trade went 0.59R in favour. The structural stop was not the problem."
   ]
  },
  "L004": {
@@ -215,17 +215,17 @@
   "rule": "Cap planned risk at Rs 200 on every trade, including the first trade of the day when nothing else is open. If the structural stop distance times the intended quantity exceeds Rs 200, set quantity = 200 / (entry - stop) for shorts, or 200 / (stop - entry) for longs.",
   "scope": "sizing",
   "created": "2026-11-19",
-  "updated": "2026-12-18",
-  "support": 10,
+  "updated": "2026-12-23",
+  "support": 11,
   "against": 0,
   "status": "active",
   "evidence": [
-   "2026-11-27 (reinforce): RELIANCE 10:32 (Rs 226.80) and BHARTIARTL 10:34 (Rs 212.50) were both sent above the Rs 200 cap while citing L016. RELIANCE's excess risk was then 'repaired' by a stop move, as L030 forbids.",
    "2026-11-30 (reinforce): ICICIBANK 11:41 went out with Rs 283.80 planned risk and lost net -185.91, the day's largest loss. At the cap the loss would have been about 15% smaller.",
    "2026-12-14 (reinforce): INFY 09:30 (Rs 217.60) and SBIN 10:37 (Rs 227.50) both went out above the Rs 200 cap. INFY's Rs 128 heat would have been about Rs 118 at a capped size. The breaches were not punished today, but they were the only rule failures on entry.",
    "2026-12-16 (reinforce): AXISBANK 09:46: qty 27 with a 10-point stop put risk at Rs 286.20. Qty 20 would have kept the loss near Rs 135 gross instead of Rs 178.",
    "2026-12-17 (reinforce): LT 11:17: the risk cap was breached on the only trade of the day.",
-   "2026-12-18 (reinforce): LT 11:20 planned Rs 252 of risk against the Rs 200 cap and lost Rs 155 net. At capped size the loss would have been about Rs 100 net."
+   "2026-12-18 (reinforce): LT 11:20 planned Rs 252 of risk against the Rs 200 cap and lost Rs 155 net. At capped size the loss would have been about Rs 100 net.",
+   "2026-12-23 (reinforce): RELIANCE 10:15: sizing 32 qty to a Rs 163.20 risk field kept the worst open loss at Rs -19 and the maximum possible loss inside the cap."
   ]
  },
  "L017": {
@@ -560,7 +560,7 @@
   "updated": "2026-12-11",
   "support": 1,
   "against": 0,
-  "status": "active",
+  "status": "retired",
   "evidence": [
    "2026-12-11: NIFTYBEES 13:30 used a stop-entry on the 13:05 day high after the 12:15-12:45 leg had ended. It filled at the top, never made more than Rs 1, and was stopped for Rs -81.58 net."
   ]
@@ -609,7 +609,7 @@
   "updated": "2026-12-14",
   "support": 1,
   "against": 0,
-  "status": "active",
+  "status": "retired",
   "evidence": [
    "2026-12-14: INFY 09:30 (3.4R target), SBIN 10:37 (about 3.4R) and AXISBANK 11:59 (3R) never reached 1R. The far targets did nothing, and all profit came from trailing stops."
   ]
@@ -621,7 +621,7 @@
   "updated": "2026-12-14",
   "support": 1,
   "against": 0,
-  "status": "active",
+  "status": "retired",
   "evidence": [
    "2026-12-14: SBIN 11:05 called the trade 0.73R using Rs 178 while the plan risk field was Rs 227.50 (0.57R). Inconsistent R makes L009, L012 and L032 triggers unreliable."
   ]
@@ -819,6 +819,42 @@
   "status": "active",
   "evidence": [
    "2026-12-22: BHARTIARTL 10:45 was exited at 11:00 for Rs -41 although best open profit (Rs 27) had beaten charges (Rs 23) and the 1992.80 stop was never threatened; the stock then fell to 1968."
+  ]
+ },
+ "L064": {
+  "rule": "When peak open profit reaches 0.5R of the plan risk field, move the stop in that decision to entry - (charges + Rs 20)/qty for shorts (entry + that amount for longs). Do not wait for the 0.6R trigger of L032/L045. If that stop is beyond the current price, exit at market instead.",
+  "scope": "stop",
+  "created": "2026-12-23",
+  "updated": "2026-12-23",
+  "support": 1,
+  "against": 0,
+  "status": "active",
+  "evidence": [
+   "2026-12-23: RELIANCE 10:15 short peaked at Rs 96 = 0.59R, Rs 2 short of the 0.6R trigger, so no lock was set. A stop at 1226.4 - 45.71/32 = about 1224.97 would have been hit on the pullback for about Rs +20 net, instead of Rs -22.51."
+  ]
+ },
+ "L065": {
+  "rule": "When a trade has shown peak open profit of at least 0.5R and a stop adjustment is made, the new stop must put the remaining loss at or below 25% of planned risk. That means the stop must be no more than 0.25R/qty beyond entry against the trade. Never call a move 'tighten' if the open loss from the new stop exceeds the peak open profit already seen.",
+  "scope": "stop",
+  "created": "2026-12-23",
+  "updated": "2026-12-23",
+  "support": 1,
+  "against": 0,
+  "status": "active",
+  "evidence": [
+   "2026-12-23: RELIANCE 10:36: the stop moved from 1231.10 to 1229.70, which still risked about Rs 106 against a Rs 96 peak. That was worse than giving back the whole move, and the stop adjustment protected nothing."
+  ]
+ },
+ "L066": {
+  "rule": "Before any hand exit, check two things: whether the gross P&L from the exit would exceed charges, and whether an exit trigger has occurred (a 5-minute close back through entry or trigger, valid_minutes expiry, or the structural stop being hit). If gross would not exceed charges and no trigger has occurred, do not exit. Instead, set the stop to entry \u00b1 (charges + Rs 20)/qty if price allows, or leav",
+  "scope": "exit",
+  "created": "2026-12-23",
+  "updated": "2026-12-23",
+  "support": 1,
+  "against": 0,
+  "status": "active",
+  "evidence": [
+   "2026-12-23: RELIANCE 10:50 hand exit at 1226.30 came 10 minutes before the 11:00 expiry, with no close back above the 1226.40 trigger. It booked Rs 3.20 gross against Rs 25.71 of charges, paying the full cost of the trade for no reason."
   ]
  }
 }

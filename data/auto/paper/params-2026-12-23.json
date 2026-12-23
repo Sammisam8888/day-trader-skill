@@ -1,0 +1,69 @@
+{
+ "day_read": "A low-volatility, pinned range day (VIX 13.1 and falling, Nifty boxed between the 25400 put wall and 25500 call wall). Indices are pressing range highs late (where_in_range ~0.96) on a BankNifty volume pickup, but upticks are weak, momentum is fading and news/FII tilt is bearish, so this is more likely a late poke than a clean trend leg. With under 30 minutes to the 14:50 flat, any new trade mostl",
+ "models": {
+  "liq_run": {
+   "enabled": 0,
+   "why": "Lost heavily on the last two days (6/24 wins each); stop-run follow-through is unlikely in thin volume."
+  },
+  "vwap_trend": {
+   "confirm": 4,
+   "enabled": 0,
+   "invert": 1,
+   "why": "Keep it off: 34 trades at -3875 and the inverted twin is also negative, so there is no trend to ride."
+  },
+  "orb": {
+   "minutes": 30,
+   "max_width_pct": 1.0,
+   "invert": 1,
+   "enabled": 0,
+   "why": "orb@ai is -1995, and even the inverted twins only scrape by after charges. The opening-range setups are largely spent by 10:52, so stop paying charges."
+  },
+  "volume_burst": {
+   "vol_x": 4.0,
+   "enabled": 0,
+   "why": "It is 0/3 (-1600) and the inverted twin is also slightly negative; bursts on 0.8x volume are noise, so stop paying charges."
+  },
+  "vwap_revert": {
+   "band_sd": 2.7,
+   "stop_sd": 1.2,
+   "enabled": 0,
+   "invert": 0,
+   "side": 2,
+   "why": "Keep it off: both directions bleed charges in the pinned range (the inverted twin is -3708)."
+  },
+  "bollinger_fade": {
+   "enabled": 0,
+   "invert": 1,
+   "why": "The inverted twin has shrunk to +54 on 22 trades and @ai is -1965. On 0.24x volume, band pokes are noise in both directions, so stop paying charges."
+  },
+  "fcr": {
+   "invert": 1,
+   "why": "fcr is 0/2 and fcr_inv is 2/2; first-candle breaks are reversing on this pinned tape."
+  },
+  "ema_cross": {
+   "enabled": 0,
+   "why": "Crossovers chop in a flat, low-volatility range; cut trades."
+  },
+  "squeeze_break": {
+   "enabled": 0,
+   "why": "Breakouts from compression are unlikely to follow through between the option walls."
+  },
+  "liq_sweep": {
+   "enabled": 0,
+   "target_r": 1.5,
+   "side": 2,
+   "why": "It is 1/5 (-1344) and the fixed copy is 0/4. Sweeps are not reclaiming in thin midday volume, so cut it."
+  },
+  "opening_drive_fade": {
+   "enabled": 0,
+   "invert": 1,
+   "why": "The opening drive is long spent at 13:22, and @ai is -2375. Late signals here would only be range noise."
+  },
+  "rsi2": {
+   "side": 2,
+   "enabled": 0,
+   "why": "@ai is -1033 short-only, the fixed copy is -626 and the inverted twin is -1000. No side has an edge on this dead midday tape, so stop paying charges."
+  }
+ },
+ "at": "2026-12-23T14:22:07+05:30"
+}
