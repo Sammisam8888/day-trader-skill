@@ -1,0 +1,76 @@
+{
+ "day_read": "A low-volatility bearish grind into the close. Nifty is -0.54% from the open and sits at the bottom of its range (0.03). Breadth is 8 up / 42 down, IT, FMCG and Auto are weak, and volume is very thin (0.21x). With 28 minutes until flat, any new trade is mostly charges unless it rides the downside stop-run.",
+ "models": {
+  "orb": {
+   "minutes": 15,
+   "max_width_pct": 0.8,
+   "target_x": 2.0,
+   "invert": 1,
+   "enabled": 0,
+   "why": "Even the 5/5 wins net negative after charges, and opening-range signals are stale at 11:22."
+  },
+  "vwap_revert": {
+   "band_sd": 2.0,
+   "stop_sd": 1.0,
+   "invert": 1,
+   "side": 0,
+   "enabled": 0,
+   "why": "@ai is -1791 on 31 trades, so churn is eating the inverted edge. With 0.21x volume and under 30 minutes left, the remaining fades or anti-fades can't cover charges."
+  },
+  "vwap_trend": {
+   "enabled": 0,
+   "side": 2,
+   "confirm": 3,
+   "stop_atr": 3.0,
+   "why": "@ai is -669 on 5/14 wins, the base is -416 and the inverted copy is -2326. No version has an edge in this grind, and charges eat the churn."
+  },
+  "ema_cross": {
+   "enabled": 0,
+   "why": "Crossovers whipsaw in a low-volatility, directionless holiday session."
+  },
+  "rsi2": {
+   "low": 7.0,
+   "high": 93.0,
+   "target_atr": 1.2,
+   "side": 2,
+   "enabled": 0,
+   "why": "The base copy is -2272 and the inverted copy's +630 on 12 trades is too thin an edge after charges at midday."
+  },
+  "bollinger_fade": {
+   "sd": 2.5,
+   "enabled": 0,
+   "why": "The base copy is -3250 on 1/10 wins. Fading the band loses in a one-way grind."
+  },
+  "squeeze_break": {
+   "invert": 1,
+   "target_atr": 2.0,
+   "enabled": 0,
+   "why": "@ai is -718, the base -743 and the inverted copy -552. Neither direction pays with 90 minutes left."
+  },
+  "volume_burst": {
+   "enabled": 0,
+   "why": "The base copy is -3365 and the inverted copy is -919. At 0.41x volume, bursts are noise that charges eat."
+  },
+  "liq_run": {
+   "enabled": 1,
+   "side": 2,
+   "hold_bars": 2,
+   "target_r": 1.5,
+   "why": "@ai is +2246 on 3/3, and Nifty is pinned at its range low with breadth this weak, so short stop-runs below equal lows still fit. Target cut to 1.5R so trades can resolve before 14:50."
+  },
+  "liq_sweep": {
+   "sweep_pct": 0.06,
+   "target_r": 1.5,
+   "side": 2,
+   "enabled": 0,
+   "why": "The base copy is -2375. Sweeps get no reclaim follow-through in thin, trending midday trade."
+  },
+  "fcr": {
+   "target_r": 2.0,
+   "max_width_pct": 1.0,
+   "enabled": 0,
+   "why": "@ai is -473, and a first-candle setup this late has little follow-through left."
+  }
+ },
+ "at": "2026-12-24T14:22:09+05:30"
+}
