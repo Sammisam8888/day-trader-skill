@@ -1,0 +1,75 @@
+{
+ "day_read": "Steady broad sell-off: Nifty is down 0.96% with breadth at 8 up / 42 down, and IT, FMCG, Realty and Auto lead the fall while VIX eases, so this is an orderly low-volatility downtrend rather than a panic. Only about 28 minutes remain before the 14:50 flat and there is no tape or bench data for today, so the aim is fewer, short-only trades with near targets that can fill in time.",
+ "models": {
+  "orb": {
+   "side": 2,
+   "minutes": 30,
+   "target_x": 2.0,
+   "why": "only about 58 minutes remain, so a 2.5x target is unlikely to fill before the forced flat; go back to the default 2.0x and keep the 30-minute, short-only setup"
+  },
+  "vwap_trend": {
+   "side": 2,
+   "confirm": 3,
+   "stop_atr": 3.0,
+   "target_atr": 3.0,
+   "why": "only about 28 minutes left, so confirm one bar sooner and use the nearest target so with-trend shorts can complete before 14:50"
+  },
+  "ema_cross": {
+   "side": 2,
+   "stop_atr": 2.0,
+   "target_atr": 2.0,
+   "why": "keep bearish crosses only, with a 2-ATR target that can be reached in the time left"
+  },
+  "rsi2": {
+   "side": 2,
+   "enabled": 0,
+   "why": "on 5-minute bars there are only a few signals left and each would barely have time to work; skip the charges"
+  },
+  "vwap_revert": {
+   "side": 2,
+   "band_sd": 2.5,
+   "enabled": 0,
+   "why": "a reversion trade needs time to come back to VWAP, which the last half hour does not give"
+  },
+  "bollinger_fade": {
+   "side": 2,
+   "sd": 2.5,
+   "enabled": 0,
+   "why": "late fades in an orderly downtrend are mostly noise that pays charges"
+  },
+  "opening_drive_fade": {
+   "enabled": 0,
+   "why": "fading the gap-down drive is a counter-trend long against 42 decliners"
+  },
+  "volume_burst": {
+   "side": 2,
+   "vol_x": 4.0,
+   "target_x": 1.5,
+   "why": "accept only a strong late volume spike and bank a quicker target"
+  },
+  "squeeze_break": {
+   "side": 2,
+   "target_atr": 2.0,
+   "why": "a downside squeeze break needs a nearer target to fill before the forced flat"
+  },
+  "liq_sweep": {
+   "side": 2,
+   "reclaim_bars": 2,
+   "target_r": 1.5,
+   "why": "fade only quick failed pokes above highs, and take profit at a nearer target"
+  },
+  "liq_run": {
+   "side": 2,
+   "hold_bars": 3,
+   "break_pct": 0.15,
+   "target_r": 1.5,
+   "enabled": 0,
+   "why": "the default copy lost heavily on 12-21 and 12-22, and there is not enough time left for a stop-run to develop"
+  },
+  "fcr": {
+   "side": 2,
+   "why": "trade the first-candle setup only in the direction of the gap-down"
+  }
+ },
+ "at": "2026-12-25T14:22:05+05:30"
+}
