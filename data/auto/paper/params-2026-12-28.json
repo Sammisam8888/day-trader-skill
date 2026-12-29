@@ -1,0 +1,76 @@
+{
+ "day_read": "This is a flat, choppy range day. Nifty is 0.0% from the open in a 0.75% range, every inverted ORB is 15/15 while straight ORBs are 0/21, and fades and stop-runs are mixed. Breadth is soft (21/29), VIX is up 3.6% and volume is year-end thin, so with about 28 minutes left, fewer trades are better.",
+ "models": {
+  "vwap_trend": {
+   "side": 0,
+   "confirm": 3,
+   "stop_atr": 3.0,
+   "target_atr": 6.0,
+   "why": "The default copy leads the bench at +3163, so stay matched to it."
+  },
+  "ema_cross": {
+   "side": 2,
+   "enabled": 0,
+   "why": "Crossovers whipsaw in a flat, thin range, so avoid the charges."
+  },
+  "orb": {
+   "minutes": 5,
+   "max_width_pct": 1.2,
+   "target_x": 2.0,
+   "invert": 1,
+   "stop_frac": 0.5,
+   "why": "Breaks keep reversing (inverted 39/39 across all widths), so stay inverted and matched to orb5_inv."
+  },
+  "vwap_revert": {
+   "band_sd": 2.5,
+   "stop_sd": 1.0,
+   "enabled": 0,
+   "why": "It is losing both straight (-1891) and inverted (-1469). Fading stretches as the tape starts to trend only adds charges."
+  },
+  "bollinger_fade": {
+   "sd": 2.5,
+   "side": 2,
+   "enabled": 0,
+   "why": "Fading upside closes fights a grinding up-trend at the range high. Save the charges."
+  },
+  "opening_drive_fade": {
+   "move_pct": 1.0,
+   "retrace": 0.5,
+   "why": "+1309 at 5/5 and its setup is largely done for the day, so leave it as is."
+  },
+  "liq_run": {
+   "hold_bars": 2,
+   "break_pct": 0.1,
+   "enabled": 0,
+   "side": 0,
+   "target_r": 2.0,
+   "why": "Riding stop-runs does not fit a range where breaks reverse. The @ai copy is 0/3 for -2544 and the default is also negative."
+  },
+  "fcr": {
+   "enabled": 0,
+   "why": "The day's setup is spent and it has failed (0/3 for @ai)."
+  },
+  "volume_burst": {
+   "vol_x": 4.0,
+   "enabled": 0,
+   "why": "It is losing in both directions (default 0/2, inverted -966). Bursts in this thin tape are noise."
+  },
+  "liq_sweep": {
+   "enabled": 0,
+   "touches": 3,
+   "sweep_pct": 0.08,
+   "reclaim_bars": 3,
+   "target_r": 2.0,
+   "why": "The default has slid to -702 and the @ai copy is -1586 on the same settings. The edge is gone, so save the charges for the last hour."
+  },
+  "rsi2": {
+   "invert": 1,
+   "why": "Inverted is +1177 (13/19) and straight is -3206, so keep it inverted."
+  },
+  "squeeze_break": {
+   "enabled": 0,
+   "why": "It loses both straight (-657) and inverted (-773), and there is too little time left for an expansion move to cover charges."
+  }
+ },
+ "at": "2026-12-28T14:22:08+05:30"
+}

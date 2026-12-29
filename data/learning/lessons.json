@@ -219,17 +219,17 @@
   "rule": "Cap planned risk at Rs 200 on every trade, including the first trade of the day when nothing else is open. If the structural stop distance times the intended quantity exceeds Rs 200, set quantity = 200 / (entry - stop) for shorts, or 200 / (stop - entry) for longs.",
   "scope": "sizing",
   "created": "2026-11-19",
-  "updated": "2026-12-24",
-  "support": 12,
+  "updated": "2026-12-28",
+  "support": 13,
   "against": 0,
   "status": "active",
   "evidence": [
-   "2026-12-14 (reinforce): INFY 09:30 (Rs 217.60) and SBIN 10:37 (Rs 227.50) both went out above the Rs 200 cap. INFY's Rs 128 heat would have been about Rs 118 at a capped size. The breaches were not punished today, but they were the only rule failures on entry.",
    "2026-12-16 (reinforce): AXISBANK 09:46: qty 27 with a 10-point stop put risk at Rs 286.20. Qty 20 would have kept the loss near Rs 135 gross instead of Rs 178.",
    "2026-12-17 (reinforce): LT 11:17: the risk cap was breached on the only trade of the day.",
    "2026-12-18 (reinforce): LT 11:20 planned Rs 252 of risk against the Rs 200 cap and lost Rs 155 net. At capped size the loss would have been about Rs 100 net.",
    "2026-12-23 (reinforce): RELIANCE 10:15: sizing 32 qty to a Rs 163.20 risk field kept the worst open loss at Rs -19 and the maximum possible loss inside the cap.",
-   "2026-12-24 (reinforce): LT 09:40, LT 10:42, RELIANCE 10:52 and INFY 11:28 all stayed under the cap, and INFY made +341 at Rs 137 actual risk. BHARTIARTL 09:45 at Rs 316 was a breach: the win was luck of size, not edge."
+   "2026-12-24 (reinforce): LT 09:40, LT 10:42, RELIANCE 10:52 and INFY 11:28 all stayed under the cap, and INFY made +341 at Rs 137 actual risk. BHARTIARTL 09:45 at Rs 316 was a breach: the win was luck of size, not edge.",
+   "2026-12-28 (reinforce): All three trades had risk fields at or below Rs 200 (160.80, 64.80, 99.20). The two losers were contained to Rs 74-84 net."
   ]
  },
  "L017": {
@@ -260,14 +260,15 @@
   "rule": "When entering a 'failed retest' of a broken ORB or day level, do not rest a limit order at the level. Require a 5-minute bar that trades to within 0.1% of the level and closes back on the breakdown side, then enter with a stop-order beyond that bar's close-side extreme and place the stop beyond that bar's opposite extreme.",
   "scope": "entry",
   "created": "2026-11-23",
-  "updated": "2026-12-17",
-  "support": 3,
+  "updated": "2026-12-28",
+  "support": 4,
   "against": 0,
   "status": "active",
   "evidence": [
    "2026-11-23: RELIANCE 09:37 filled into a rally and was stopped 1 minute later (Rs -141). ICICIBANK 09:37 filled the same way and took Rs 120 of heat before working.",
    "2026-11-25 (reinforce): INFY 09:44 bid the retest of 1146.8 without a rejection bar, filled at 1147.0 and was stopped at 1141.5 in 4 minutes with a best open profit of Rs 12.",
-   "2026-12-17 (reinforce): LT 11:17 was really a retest of a broken OR low. Taking it without the required 5-minute close back on the breakdown side produced a wick fill and a loss."
+   "2026-12-17 (reinforce): LT 11:17 was really a retest of a broken OR low. Taking it without the required 5-minute close back on the breakdown side produced a wick fill and a loss.",
+   "2026-12-28 (reinforce): BHARTIARTL 11:40 rested a limit at a just-broken level (the long-side mirror of L019), filled without a confirming 5-minute close, and was stopped in 3 minutes."
   ]
  },
  "L020": {
@@ -350,17 +351,17 @@
   "rule": "When sizing a stop-entry or limit-entry, apply the Rs 200 cap (or lower L006 cap) to the worst permitted fill: quantity = floor(cap / |worst permitted fill - stop|). If the plan's risk field exceeds the cap, reduce quantity before sending the order.",
   "scope": "sizing",
   "created": "2026-11-25",
-  "updated": "2026-12-24",
-  "support": 9,
+  "updated": "2026-12-28",
+  "support": 10,
   "against": 0,
   "status": "active",
   "evidence": [
-   "2026-11-30 (reinforce): ICICIBANK 11:41: the plan's risk field (283.80) exceeded the cap and quantity was not reduced before sending.",
    "2026-12-14 (reinforce): SBIN 10:37 cited L026 yet sent qty 35 with a plan risk field of Rs 227.50. Worst-fill sizing would have given qty 30. All three entries slipped 0.1-0.3 points past the trigger (SBIN and AXISBANK both 0.3), which confirms that sizing must use the worst fill.",
    "2026-12-16 (reinforce): AXISBANK 09:46: the plan risk field (286.20) exceeded the cap and the order was still sent. Quantity should have been floor(200/10) = 20.",
    "2026-12-17 (reinforce): LT 11:17 short was sent with plan risk Rs 219.60 at qty 9. Qty should have been floor(200/24.4) = 8.",
    "2026-12-18 (reinforce): LT 11:20 sent an order whose risk field (Rs 252) exceeded the cap without first cutting quantity. The fill at 4358.1 was also worse than the planned 4357.60.",
-   "2026-12-24 (reinforce): The BHARTIARTL 09:45 order was sent with a risk field of 316.40 despite citing L026. Quantity should have been floor(189 / 9.9) = 19, not 28."
+   "2026-12-24 (reinforce): The BHARTIARTL 09:45 order was sent with a risk field of 316.40 despite citing L026. Quantity should have been floor(189 / 9.9) = 19, not 28.",
+   "2026-12-28 (reinforce): ICICIBANK's Rs 160.80 risk field was computed at the worst permitted fill of 1639.50, and the actual fill-to-stop risk was lower (Rs 115)."
   ]
  },
  "L027": {
@@ -430,14 +431,15 @@
   "rule": "When open profit reaches 0.6R of planned risk, move the stop to entry + (charges + Rs 20)/qty for longs (entry - that amount for shorts) in that decision. Do not wait for 1R.",
   "scope": "stop",
   "created": "2026-11-27",
-  "updated": "2026-12-21",
-  "support": 3,
+  "updated": "2026-12-28",
+  "support": 4,
   "against": 0,
   "status": "active",
   "evidence": [
    "2026-11-27: RELIANCE 10:32 (peak 0.63R, finished -140) and ICICIBANK 13:15 (peak 0.87R, finished -1) would each have netted about +20. BHARTIARTL 10:34 (0.70R) would still have closed green.",
    "2026-12-14 (reinforce): SBIN 11:05 moved the stop to entry minus (charges + 20)/qty at about 0.7R, and the trade later reversed into that stop for Rs 37 net instead of a scratch or a loss.",
-   "2026-12-21 (reinforce): RELIANCE 09:45: the move to roughly entry minus (charges+20)/qty after 0.6R stopped a winner that had taken 0.73R of heat from turning into a loss."
+   "2026-12-21 (reinforce): RELIANCE 09:45: the move to roughly entry minus (charges+20)/qty after 0.6R stopped a winner that had taken 0.73R of heat from turning into a loss.",
+   "2026-12-28 (reinforce): ICICIBANK 10:50 applied the 0.6R lock to 1639.50. The trade turned into a net winner despite giving back Rs 74 from its peak."
   ]
  },
  "L033": {
@@ -495,17 +497,17 @@
   "rule": "Before sending any entry, restate in one line the exact action each cited lesson requires and check that the order matches it: order type (stop-entry vs wait-for-close), the risk field at or below the cap, and qty at or below any re-entry limit. If any cited lesson's action does not match the order, do not send it; fix the order or skip.",
   "scope": "entry",
   "created": "2026-11-30",
-  "updated": "2026-12-24",
-  "support": 8,
+  "updated": "2026-12-28",
+  "support": 9,
   "against": 0,
   "status": "active",
   "evidence": [
-   "2026-12-14 (reinforce): SBIN 10:37 cited L016/L026 and AXISBANK 11:59 cited L001/L033 without checking the order against them. SBIN's risk field exceeded the cap, and AXISBANK's level cluster triggered L021, which was not cited. The pre-send restatement was skipped.",
    "2026-12-16 (reinforce): AXISBANK 09:46 cited six lessons, but the pre-send check did not catch a risk field above the Rs 200 cap. The check exists to stop exactly this order.",
    "2026-12-17 (reinforce): LT 11:17 cited six lessons but the order's risk field (219.60) exceeded the cap. The pre-send check would have forced a qty cut or a skip.",
    "2026-12-18 (reinforce): LT 11:20 cited L016, L026 and L006, yet the order's risk field broke all three caps. A one-line restatement check would have blocked or resized it.",
    "2026-12-22 (reinforce): BHARTIARTL 13:09 cited L002, but its qty broke L002's re-entry limit; the pre-send check would have caught it.",
-   "2026-12-24 (reinforce): BHARTIARTL 09:45 cited L016, L026 and L006, yet its risk field broke all three. The pre-send restatement check was not actually done."
+   "2026-12-24 (reinforce): BHARTIARTL 09:45 cited L016, L026 and L006, yet its risk field broke all three. The pre-send restatement check was not actually done.",
+   "2026-12-28 (reinforce): BHARTIARTL 11:40 cited L067, whose action is 'wait for the pullback to form, then stop-entry', but sent a limit at the broken level. The mismatch check in L037 would have blocked the order. Loss Rs 83.65."
   ]
  },
  "L038": {
@@ -675,7 +677,7 @@
   "updated": "2026-12-17",
   "support": 1,
   "against": 0,
-  "status": "active",
+  "status": "retired",
   "evidence": [
    "2026-12-17: LT 11:17 short: the OR low 4251 had already been broken (day low 4237). The stop-entry re-break filled during a bounce still holding above VWAP 4256, showed Rs 4 best profit and reversed to 4259 in 3 minutes."
   ]
@@ -687,7 +689,7 @@
   "updated": "2026-12-17",
   "support": 1,
   "against": 0,
-  "status": "active",
+  "status": "retired",
   "evidence": [
    "2026-12-17: LT 11:17 short: trigger 4250.9 vs VWAP 4256 (0.12% apart) while bars stalled at 4260-4264 above VWAP. The stop-entry filled and failed immediately."
   ]
@@ -725,7 +727,7 @@
   "updated": "2026-12-18",
   "support": 1,
   "against": 0,
-  "status": "active",
+  "status": "retired",
   "evidence": [
    "2026-12-18: NIFTYBEES 11:03 and LT 11:20 were both longs on the same index move. Both failed in the same 11:20-11:55 window, losing Rs 224 net between them. This was one bet taken twice."
   ]
@@ -737,7 +739,7 @@
   "updated": "2026-12-18",
   "support": 1,
   "against": 0,
-  "status": "active",
+  "status": "retired",
   "evidence": [
    "2026-12-18: NIFTYBEES 11:03 peaked at +Rs 50 (0.45R), just under L022's 0.5R threshold, then lost the 293.60 break level on its way to the stop. Exiting on the close back below 293.60 would have cost roughly the charges instead of Rs 68.63 net."
   ]
@@ -771,13 +773,14 @@
   "rule": "At the start of every management decision, first compare the current time with entry_time + valid_minutes. If expiry has passed, apply L012/L027 before any other reasoning, and record the minutes past expiry in the decision.",
   "scope": "exit",
   "created": "2026-12-21",
-  "updated": "2026-12-24",
-  "support": 2,
+  "updated": "2026-12-28",
+  "support": 3,
   "against": 0,
   "status": "active",
   "evidence": [
    "2026-12-21: LT 11:57 ran 38 minutes past its 30-minute validity with no expiry action. The 0.46R peak became net Rs -42.",
-   "2026-12-24 (reinforce): The expiry check drove the LT 10:42 exit and was explicitly run in the RELIANCE 11:05 decision."
+   "2026-12-24 (reinforce): The expiry check drove the LT 10:42 exit and was explicitly run in the RELIANCE 11:05 decision.",
+   "2026-12-28 (reinforce): RELIANCE 13:24 had valid_minutes 30 (expiry 13:54) with open profit below 0.5R, but was hand-exited at 14:05, 11 minutes late. This is a process breach. The price at 13:54 is not in the data, so the P&L effect is unconfirmed."
   ]
  },
  "L060": {
@@ -833,13 +836,14 @@
   "rule": "When peak open profit reaches 0.5R of the plan risk field, move the stop in that decision to entry - (charges + Rs 20)/qty for shorts (entry + that amount for longs). Do not wait for the 0.6R trigger of L032/L045. If that stop is beyond the current price, exit at market instead.",
   "scope": "stop",
   "created": "2026-12-23",
-  "updated": "2026-12-24",
-  "support": 2,
+  "updated": "2026-12-28",
+  "support": 3,
   "against": 0,
   "status": "active",
   "evidence": [
    "2026-12-23: RELIANCE 10:15 short peaked at Rs 96 = 0.59R, Rs 2 short of the 0.6R trigger, so no lock was set. A stop at 1226.4 - 45.71/32 = about 1224.97 would have been hit on the pullback for about Rs +20 net, instead of Rs -22.51.",
-   "2026-12-24 (reinforce): LT 09:40: applying it at 09:45 secured the trade early and it still ran to target. RELIANCE 10:52: the 11:05 stop of 1227.10 ignored L064's 1226.57, or an exit at market, and the trade scratched."
+   "2026-12-24 (reinforce): LT 09:40: applying it at 09:45 secured the trade early and it still ran to target. RELIANCE 10:52: the 11:05 stop of 1227.10 ignored L064's 1226.57, or an exit at market, and the trade scratched.",
+   "2026-12-28 (reinforce): ICICIBANK 10:50 moved the stop above entry plus charges once peak profit passed 0.5R. When the spike reversed, the trade exited at net +39 instead of round-tripping."
   ]
  },
  "L065": {
@@ -870,12 +874,13 @@
   "rule": "Between 10:00 and 12:30, take a day_break stop-entry only when price has pulled back off the day low (high) since it was set and formed a lower high (higher low). Put the stop just above that lower high (below that higher low). If the day extreme was set by one of the last two 5-minute bars with no pullback, skip the stop-entry and wait for the pullback to form.",
   "scope": "entry",
   "created": "2026-12-24",
-  "updated": "2026-12-24",
-  "support": 1,
+  "updated": "2026-12-28",
+  "support": 2,
   "against": 0,
   "status": "active",
   "evidence": [
-   "2026-12-24: INFY 11:28 broke after a stalled 11:00-11:15 bounce, was never red and made +341. LT 10:42 (low printed by the 10:35 bar, -52) and RELIANCE 10:52 (low set by the 10:40 bar, +0.12) broke fresh lows with no pullback and both failed to pay."
+   "2026-12-24: INFY 11:28 broke after a stalled 11:00-11:15 bounce, was never red and made +341. LT 10:42 (low printed by the 10:35 bar, -52) and RELIANCE 10:52 (low set by the 10:40 bar, +0.12) broke fresh lows with no pullback and both failed to pay.",
+   "2026-12-28 (reinforce): ICICIBANK 10:38 followed L067 (pullback, then higher lows, then stop-entry) and was the day's only winner. BHARTIARTL 11:40 used L067 to skip the stop-entry correctly but replaced it with a resting limit rather than waiting for the higher low, and lost Rs 83.65."
   ]
  },
  "L068": {
@@ -900,6 +905,54 @@
   "status": "active",
   "evidence": [
    "2026-12-24: LT 09:40 (0.22% from VWAP, +255) and BHARTIARTL 09:45 (0.50% from VWAP, stop above VWAP 1963.25, +268) were both MIXED-market ORB shorts on stock-level DOWN names, and both won."
+  ]
+ },
+ "L070": {
+  "rule": "When L067 blocks a day_break stop-entry because the breakout bar set the extreme with no pullback, do not substitute a resting limit at or near the broken level. Wait for a pullback 5-minute bar that holds above the broken level (below it for shorts) and closes back in the trade direction. Then stop-entry beyond that bar's extreme, with the stop beyond its opposite extreme. If a 5-minute bar close",
+  "scope": "entry",
+  "created": "2026-12-28",
+  "updated": "2026-12-28",
+  "support": 1,
+  "against": 0,
+  "status": "active",
+  "evidence": [
+   "2026-12-28: BHARTIARTL 11:40: the limit at 1953.80 filled into a retest that broke 1952.30 and stopped out at 1950.30 within 3 minutes (net -83.65)."
+  ]
+ },
+ "L071": {
+  "rule": "When taking a failed_break short (long), require the rejection 5-minute bar to close at least 0.1% back inside the range below the range high (above the range low) and in the lower (upper) third of its own range. If either condition fails, skip the entry.",
+  "scope": "entry",
+  "created": "2026-12-28",
+  "updated": "2026-12-28",
+  "support": 1,
+  "against": 0,
+  "status": "active",
+  "evidence": [
+   "2026-12-28: RELIANCE 13:24: the 13:15 rejection bar closed at 1227.40, only 0.03% under the 1227.80 range high. The short never reached 0.5R (best Rs 35) and lost Rs 73.72 net."
+  ]
+ },
+ "L072": {
+  "rule": "For the R thresholds in L009/L032/L045/L064, compute R as |actual entry - stop| x filled qty. Use the plan risk field only when the fill was at the worst permitted price. State the R basis used in the adjustment reasoning.",
+  "scope": "stop",
+  "created": "2026-12-28",
+  "updated": "2026-12-28",
+  "support": 1,
+  "against": 0,
+  "status": "active",
+  "evidence": [
+   "2026-12-28: ICICIBANK 10:50: the 0.6R lock fired off the actual Rs 115 risk. Against the Rs 160.80 plan field, the Rs 69.6 peak was only 0.43R and no lock would have triggered before the spike reversed. The earlier lock is what kept the trade net positive."
+  ]
+ },
+ "L073": {
+  "rule": "When open profit jumps by 0.5R or more within a single 5-minute bar after a stop has already been locked above entry (below entry for shorts), move the stop in that decision to lock at least 60% of the new peak gross open profit. Do not wait for the bar to close or for the next scheduled check.",
+  "scope": "exit",
+  "created": "2026-12-28",
+  "updated": "2026-12-28",
+  "support": 1,
+  "against": 0,
+  "status": "active",
+  "evidence": [
+   "2026-12-28: ICICIBANK 10:50-10:53: peak profit rose from Rs 99 to Rs 139 within about 2 minutes while the stop stayed at the earlier lock. The trade exited at gross Rs 64.80, giving back Rs 74. A 60% lock of Rs 139 would have kept about Rs 83."
   ]
  }
 }
