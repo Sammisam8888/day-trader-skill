@@ -1,0 +1,78 @@
+{
+ "day_read": "A bearish trend day on monthly expiry with very narrow breadth (6 up, 44 down). Nifty is at the day's low (4% of range), just under the 25200 put wall, on thin volume (0.35x) with 28 minutes to the 14:50 flat. Few setups remain, so each trade's charges weigh heavily and the bench should only keep its proven earners.",
+ "models": {
+  "orb": {
+   "minutes": 30,
+   "max_width_pct": 1.2,
+   "target_x": 2.0,
+   "invert": 1,
+   "stop_frac": 0.5,
+   "enabled": 0,
+   "why": "@ai is -3172 inverted, and normal and inverted orb30 are both near flat. Few fresh range breaks come after noon, so switch off to save charges."
+  },
+  "vwap_trend": {
+   "confirm": 4,
+   "stop_atr": 3.5,
+   "enabled": 0,
+   "why": "It is 1 of 13 today and Rs -5052. Trend-follow keeps getting chopped inside the pin."
+  },
+  "vwap_revert": {
+   "band_sd": 2.5,
+   "stop_sd": 1.2,
+   "why": "Best @ai copy (+2053, 4 of 7). Price stretched near the low around the put wall still favours a snap toward VWAP into expiry, so keep the selective wide bands."
+  },
+  "rsi2": {
+   "low": 10.0,
+   "high": 93.0,
+   "enabled": 1,
+   "side": 2,
+   "why": "+591 at 13 of 22 with with-trend shorts under the falling 20-EMA. Keep shorts only, no change."
+  },
+  "liq_run": {
+   "break_pct": 0.15,
+   "hold_bars": 3,
+   "enabled": 1,
+   "side": 2,
+   "target_r": 2.0,
+   "why": "+1654, the second-best @ai copy, and price is breaking low pools below 25200 on bearish breadth. Keep shorts with the stricter hold."
+  },
+  "liq_sweep": {
+   "reclaim_bars": 3,
+   "enabled": 0,
+   "why": "Both the default (-1141) and @ai (-1350) copies lose. In the bearish drift the low sweeps are not reclaiming, so turn it off to save charges."
+  },
+  "ema_cross": {
+   "fast": 9,
+   "slow": 21,
+   "enabled": 0,
+   "side": 2,
+   "why": "The earlier edge is gone: the default is now -682, the inverted copy -1382, and @ai -2277 at 0 of 2. Fresh shorts at the range low, into the 25200 put wall, have a poor reward for the charges, so swit"
+  },
+  "volume_burst": {
+   "invert": 1,
+   "vol_x": 3.5,
+   "enabled": 0,
+   "why": "Both directions lose after charges today."
+  },
+  "fcr": {
+   "enabled": 0,
+   "why": "Today's single setup is used up and lost."
+  },
+  "squeeze_break": {
+   "invert": 1,
+   "enabled": 0,
+   "why": "The inverted @ai copy wins 8 of 10 yet is -445 net, because small wins do not cover charges. Little time is left for new squeezes to resolve, so stop paying fees."
+  },
+  "bollinger_fade": {
+   "sd": 2.2,
+   "side": 2,
+   "enabled": 0,
+   "why": "@ai is 0 of 8 (-2988) and the default is 0 of 6. Even upper-band-only fades fail in this grind, so stop paying charges."
+  },
+  "opening_drive_fade": {
+   "enabled": 0,
+   "why": "The opening window is past and there is no new setup."
+  }
+ },
+ "at": "2026-12-29T14:22:08+05:30"
+}
