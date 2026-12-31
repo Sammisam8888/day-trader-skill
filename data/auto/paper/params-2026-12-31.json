@@ -1,0 +1,71 @@
+{
+ "day_read": "A mildly bullish, range-bound year-end session: Nifty is up 0.61% from the open and sits at 0.72 of a 0.94% range on broad 32/18 breadth with low VIX. Breakouts keep failing (every inverted ORB/FCR copy is perfect) and the grind favours VWAP trend-following. With under 30 minutes until the 14:50 flat, fewer trades matter more than new ideas.",
+ "models": {
+  "orb": {
+   "minutes": 15,
+   "invert": 1,
+   "target_x": 1.5,
+   "why": "Inverted ORB is still 8 for 8 on @ai and perfect on every inverted copy; keep fading the breaks."
+  },
+  "vwap_trend": {
+   "enabled": 1,
+   "confirm": 5,
+   "side": 1,
+   "why": "The slow drift up keeps paying trend-following. Confirm 5 keeps late trades few, and long-only matches the rising tape and breadth so it skips counter-trend whipsaws."
+  },
+  "ema_cross": {
+   "enabled": 0,
+   "why": "Crossovers whipsaw in a range; lost on 12-29"
+  },
+  "volume_burst": {
+   "enabled": 0,
+   "why": "High trade count and heavy losses recently, and bursts are unreliable on low-volume holiday tape"
+  },
+  "vwap_revert": {
+   "band_sd": 2.5,
+   "stop_sd": 1.0,
+   "why": "@ai is -651 at 2.0 sd. With little time left for a reversion to reach VWAP before 14:50, take only the larger stretches and cut charges."
+  },
+  "rsi2": {
+   "low": 10.0,
+   "high": 90.0,
+   "enabled": 1,
+   "invert": 1,
+   "stop_atr": 1.5,
+   "target_atr": 1.5,
+   "why": "rsi2_inv (+1495) and its futures copy keep winning while the fixed copy bleeds; stay inverted."
+  },
+  "opening_drive_fade": {
+   "move_pct": 0.6,
+   "enabled": 0,
+   "why": "The opening-drive setup is stale by noon, and @ai has slipped from +291 to -407 on one large loss; stop paying charges on it."
+  },
+  "fcr": {
+   "invert": 1,
+   "target_r": 3.0,
+   "enabled": 0,
+   "why": "FCR allows one setup a day and it is long spent; nothing left to gain this late."
+  },
+  "liq_run": {
+   "enabled": 0,
+   "why": "@ai is 0 for 2 (-1418), and the options (-2983) and futures (-3233) copies also lose. Stop-runs will not follow through on 0.3x volume in a mid-range drift late in the session, so stop paying charges "
+  },
+  "liq_sweep": {
+   "touches": 3,
+   "reclaim_bars": 3,
+   "target_r": 1.5,
+   "enabled": 0,
+   "why": "Sweep reversals are 0 for 3 on the fixed copy and 1 for 4 on @ai today; they are not working even in this range, so stop paying charges on them."
+  },
+  "squeeze_break": {
+   "enabled": 0,
+   "why": "Squeeze breakouts on near-zero volume are likely to fail like the ORB and FCR breaks did."
+  },
+  "bollinger_fade": {
+   "sd": 2.0,
+   "enabled": 0,
+   "why": "@ai is now -1711 on 17 trades, the same as the fixed copy, and the inverted copy also loses (-2934). Neither side pays its charges, so turn it off."
+  }
+ },
+ "at": "2026-12-31T14:22:11+05:30"
+}
