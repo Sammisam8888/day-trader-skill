@@ -1,0 +1,69 @@
+{
+ "day_read": "A thin New Year holiday range day. Nifty is +0.2% from open inside a 0.74% range, Bank Nifty is flat, volume is light, and price is pinned between the 25200 put wall and the 25300 call wall. Breakout and trend models have bled all day, and with about 28 minutes to the 14:50 flat, fewer trades are better.",
+ "models": {
+  "orb": {
+   "minutes": 30,
+   "invert": 0,
+   "max_width_pct": 1.2,
+   "target_x": 2.0,
+   "enabled": 0,
+   "why": "A late breakout inside the option walls is a trap that only adds charges."
+  },
+  "vwap_revert": {
+   "band_sd": 2.5,
+   "stop_sd": 1.0,
+   "enabled": 0,
+   "why": "0/10 for -5316 on the default. Fading a grind keeps losing."
+  },
+  "vwap_trend": {
+   "enabled": 0,
+   "confirm": 3,
+   "stop_atr": 3.0,
+   "target_atr": 6.0,
+   "why": "Every copy loses on VWAP whipsaw in thin volume."
+  },
+  "ema_cross": {
+   "enabled": 0,
+   "why": "Crossovers churn on a low-volume drift and keep losing in the standard direction."
+  },
+  "rsi2": {
+   "enabled": 0,
+   "why": "Repeated heavy losses (12-31, 12-28) and an overtrading risk."
+  },
+  "bollinger_fade": {
+   "sd": 2.2,
+   "why": "@ai is +691 on a few selective fades inside the range, so I am leaving it as is."
+  },
+  "squeeze_break": {
+   "enabled": 0,
+   "why": "Breakouts from compression are unlikely to follow through on holiday volume."
+  },
+  "volume_burst": {
+   "enabled": 0,
+   "why": "Volume is 0.4-0.6x normal and both copies are negative, so bursts are noise and cost charges."
+  },
+  "opening_drive_fade": {
+   "move_pct": 0.5,
+   "retrace": 0.5,
+   "enabled": 0,
+   "why": "The opening-drive window has passed, and the @ai copy is slightly negative. Avoid a late, low-quality trigger."
+  },
+  "liq_sweep": {
+   "touches": 3,
+   "sweep_pct": 0.06,
+   "target_r": 1.5,
+   "why": "@ai is +1586 against -147 for the default. Sweep-and-reclaim fits the pinned range, so I am keeping the tuned settings."
+  },
+  "liq_run": {
+   "side": 0,
+   "enabled": 0,
+   "why": "2/8 on both copies. Stop-runs do not hold on holiday volume."
+  },
+  "fcr": {
+   "side": 0,
+   "target_r": 3.0,
+   "why": "The default fcr (+1022) beat the short-only copy (-982). Return to the defaults in case another setup qualifies."
+  }
+ },
+ "at": "2027-01-01T14:22:06+05:30"
+}
